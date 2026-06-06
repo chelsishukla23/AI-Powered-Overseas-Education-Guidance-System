@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chatbot Debug Test</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        #messages { border: 1px solid #ccc; padding: 10px; height: 400px; overflow-y: scroll; margin: 10px 0; }
+        .user { color: blue; }
+        .bot { color: green; }
+        .error { color: red; }
+        input { width: 70%; padding: 8px; }
+        button { padding: 8px 20px; }
+        #debug { background: #f0f0f0; padding: 10px; margin-top: 20px; font-family: monospace; font-size: 12px; }
+    </style>
+</head>
+<body>
+    <h2>Chatbot Debug Test</h2>
+    <div id="debug">Status: Initializing...</div>
+    <div id="messages"></div>
+    <input type="text" id="input" placeholder="Type your message...">
+    <button onclick="send()">Send</button>
+    <button onclick="clearChat()">Clear</button>
+
+    <script>
+        let sessionId = null;
+        const messages = document.getElementById('messages');
+        const debugDiv = document.getElementById('debug');
+
+        function log(msg, data) {
+            console.log(msg, data);
+            debugDiv.innerHTML = `${msg}: ${JSON.stringify(data, null, 2)}`;
+        }
+
+        async function init() {
+            try {
+                log('Initializing', 'Calling /chat/start...');
+                const response = await fetch('http://localhost:8000/chat/start', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({})
+                });
+                
+                const data = await response.json();
+                sessionId = data.session_id;
+                log('Session created', { sessionId, data });
+                addMsg('System', `Session created: ${sessionId}`, 'bot');
+            } catch (error) {
+                log('Init error', error);
+                addMsg('Error', error.message, 'error');
+            }
+        }
+
+        async function send() {
+            const input = document.getElementById('input');
+            const message = input.value.trim();
+            
+            if (!message) return;
+            if (!sessionId) {
+                alert('No session! Click refresh.');
+                return;
+            }
+
+            addMsg('You', message, 'user');
+            input.value = '';
+
+            try {
+                log('Sending message', { sessionId, message });
+                
+                const response = await fetch('http://localhost:8000/chat/message', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        session_id: sessionId,
+                        message: message
+                    })
+                });
+
+                log('Response status', response.status);
+                
+                const data = await response.json();
+                log('Response data', data);
+
+                if (!response.ok) {
+                    addMsg('Error', `HTTP ${response.status}: ${data.detail || JSON.stringify(data)}`, 'error');
+                    return;
+                }
+
+                if (data.reply) {
+                    addMsg('Bot', data.reply, 'bot');
+                    if (data.sources && data.sources.length > 0) {
+                        addMsg('Sources', `${data.sources.length} sources found`, 'bot');
+                    }
+                } else {
+                    addMsg('Error', 'No reply in response: ' + JSON.stringify(data), 'error');
+                }
+            } catch (error) {
+                log('Send error', error);
+                addMsg('Error', error.message, 'error');
+            }
+        }
+
+        function addMsg(sender, text, cls) {
+            const div = document.createElement('div');
+            div.className = cls;
+            div.innerHTML = `<strong>${sender}:</strong> ${text}`;
+            messages.appendChild(div);
+            messages.scrollTop = messages.scrollHeight;
+        }
+
+        function clearChat() {
+            messages.innerHTML = '';
+            sessionId = null;
+            init();
+        }
+
+        document.getElementById('input').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') send();
+        });
+
+        init();
+    </script>
+</body>
+</html>

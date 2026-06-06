@@ -1,0 +1,16 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^C:/Users/CLEON/OneDrive/Desktop/FYP/\\.venv/Scripts/python\\.exe -c \"import requests; print\\(requests\\.get\\('http://localhost:8000/health'\\)\\.json\\(\\)\\)\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^C:/Users/CLEON/OneDrive/Desktop/FYP/\\.venv/Scripts/python\\.exe -m uvicorn backend\\.main:app --host 0\\.0\\.0\\.0 --port 8000$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^C:/Users/CLEON/OneDrive/Desktop/FYP/\\.venv/Scripts/python\\.exe -c \"import requests; r = requests\\.get\\('http://localhost:8000/health'\\); print\\(r\\.json\\(\\)\\)\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

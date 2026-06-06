@@ -1,0 +1,42 @@
+{
+  "session_id": "cdfda78a-b1b0-4b35-972a-0568beb1ccc9",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "What GRE score do I need for MIT?",
+      "timestamp": 1770443042.4743974,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "I apologize, but I don't have enough information to answer your question. Please try rephrasing or ask about specific universities, programs, or application requirements.",
+      "timestamp": 1770443042.4768085,
+      "metadata": {
+        "sources": [],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "What documents do I need for applications?",
+      "timestamp": 1770443045.577301,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "I apologize, but I don't have enough information to answer your question. Please try rephrasing or ask about specific universities, programs, or application requirements.",
+      "timestamp": 1770443045.5811257,
+      "metadata": {
+        "sources": [],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1770443039.9884343,
+  "last_activity": 1770443045.58113,
+  "metadata": {}
+}

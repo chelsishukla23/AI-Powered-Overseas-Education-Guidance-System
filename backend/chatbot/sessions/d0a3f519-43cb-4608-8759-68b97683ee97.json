@@ -1,0 +1,144 @@
+{
+  "session_id": "d0a3f519-43cb-4608-8759-68b97683ee97",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "What GPA do I need for top universities?",
+      "timestamp": 1765176594.540601,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about American University, USC, University Of Californa, Los Angeles (UCLA): \u2022 Q: What GPA do I need for top universities?\nA: Top universities typically require a GPA of 3. \u2022 Admission Statistics for American University:. \u2022 Average accepted GPA: 3. \u2022 Admission Statistics for Northeastern University:. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1765176594.5431397,
+      "metadata": {
+        "sources": [
+          {
+            "id": "faq_1",
+            "source": "FAQ: Admissions",
+            "excerpt": "Q: What GPA do I need for top universities?\nA: Top universities typically require a GPA of 3.5+ (on a 4.0 scale) or 8.5+ (on a 10.0 scale). However, GPA is just one factor - research experience, recom...",
+            "score": 0.864,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "stats_american_university",
+            "source": "Admissions Data: American University",
+            "excerpt": "Admission Statistics for American University:. Average accepted GPA: 3.63. Average GRE Verbal: 158. Average GRE Quant: 156. Average Total GRE: 313. Average GRE Analytical: 4.3. Based on 158 admission ...",
+            "score": 0.601,
+            "url": "",
+            "program_id": "",
+            "university": "American University",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_northeastern_university",
+            "source": "Admissions Data: Northeastern University",
+            "excerpt": "Admission Statistics for Northeastern University:. Average accepted GPA: 3.68. Average GRE Verbal: 154. Average GRE Quant: 159. Average Total GRE: 313. Average GRE Analytical: 4.0. Based on 286 admiss...",
+            "score": 0.56,
+            "url": "",
+            "program_id": "",
+            "university": "Northeastern University",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_usc",
+            "source": "Admissions Data: USC",
+            "excerpt": "Admission Statistics for USC:. Average accepted GPA: 3.79. Average GRE Verbal: 154. Average GRE Quant: 162. Average Total GRE: 316. Average GRE Analytical: 3.7. Based on 88 admission records....",
+            "score": 0.55,
+            "url": "",
+            "program_id": "",
+            "university": "USC",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_university_of_californa,_los_angeles_(ucla)",
+            "source": "Admissions Data: University Of Californa, Los Angeles (UCLA)",
+            "excerpt": "Admission Statistics for University Of Californa, Los Angeles (UCLA):. Average accepted GPA: 3.73. Average GRE Verbal: 160. Average GRE Quant: 162. Average Total GRE: 322. Average GRE Analytical: 4.4....",
+            "score": 0.548,
+            "url": "",
+            "program_id": "",
+            "university": "University Of Californa, Los Angeles (UCLA)",
+            "source_type": "statistics"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "What GRE score do I need for MIT?",
+      "timestamp": 1765176714.8852375,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about Stanford University, George Mason University, Massachusetts Institute of Technology: \u2022 Q: What is a good GRE score?\nA: For competitive programs, aim for 320+ (Verbal + Quantitative combined). \u2022 Top tier universities often see average scores of 325+. \u2022 University: Massachusetts Institute of Technology. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Science in Computer Science. These programs are available in: USA. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1765176714.8866212,
+      "metadata": {
+        "sources": [
+          {
+            "id": "faq_2",
+            "source": "FAQ: Test Scores",
+            "excerpt": "Q: What is a good GRE score?\nA: For competitive programs, aim for 320+ (Verbal + Quantitative combined). Top tier universities often see average scores of 325+. The Analytical Writing score should be ...",
+            "score": 0.646,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "prog_001",
+            "source": "Program: Massachusetts Institute of Technology - Master of Science in Computer Science",
+            "excerpt": "University: Massachusetts Institute of Technology. Program: Master of Science in Computer Science. Country: USA. Description: MIT's CS program offers cutting-edge research in AI, systems, and theory. ...",
+            "score": 0.576,
+            "url": "https://www.eecs.mit.edu",
+            "program_id": "prog_001",
+            "university": "Massachusetts Institute of Technology",
+            "source_type": "program"
+          },
+          {
+            "id": "stats_ucsd",
+            "source": "Admissions Data: UCSD",
+            "excerpt": "Admission Statistics for UCSD:. Average accepted GPA: 3.88. Average GRE Verbal: 160. Average GRE Quant: 164. Average Total GRE: 324. Average GRE Analytical: 4.1. Based on 171 admission records....",
+            "score": 0.546,
+            "url": "",
+            "program_id": "",
+            "university": "UCSD",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_stanford_university",
+            "source": "Admissions Data: Stanford University",
+            "excerpt": "Admission Statistics for Stanford University:. Average accepted GPA: 3.84. Average GRE Verbal: 156. Average GRE Quant: 166. Average Total GRE: 322. Average GRE Analytical: 4.4. Based on 702 admission ...",
+            "score": 0.545,
+            "url": "",
+            "program_id": "",
+            "university": "Stanford University",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_george_mason_university",
+            "source": "Admissions Data: George Mason University",
+            "excerpt": "Admission Statistics for George Mason University:. Average accepted GPA: 3.57. Average GRE Verbal: 155. Average GRE Quant: 158. Average Total GRE: 313. Average GRE Analytical: 4.1. Based on 111 admiss...",
+            "score": 0.544,
+            "url": "",
+            "program_id": "",
+            "university": "George Mason University",
+            "source_type": "statistics"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1765176442.0651963,
+  "last_activity": 1765176714.8866224,
+  "metadata": {}
+}

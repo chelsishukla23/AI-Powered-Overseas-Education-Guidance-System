@@ -1,0 +1,58 @@
+{
+  "session_id": "d9a6d4e7-604b-4eb1-b950-2eec7910283b",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "What are the top universities for Computer Science?",
+      "timestamp": 1770818467.0713196,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "I apologize, but I don't have enough information to answer your question. Please try rephrasing or ask about specific universities, programs, or application requirements.",
+      "timestamp": 1770818467.073873,
+      "metadata": {
+        "sources": [],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "Tell me about visa requirements",
+      "timestamp": 1770818478.7166722,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "I apologize, but I don't have enough information to answer your question. Please try rephrasing or ask about specific universities, programs, or application requirements.",
+      "timestamp": 1770818478.7202916,
+      "metadata": {
+        "sources": [],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "What documents do I need for applications?",
+      "timestamp": 1770818479.892376,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "I apologize, but I don't have enough information to answer your question. Please try rephrasing or ask about specific universities, programs, or application requirements.",
+      "timestamp": 1770818479.8957672,
+      "metadata": {
+        "sources": [],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1770818354.9351964,
+  "last_activity": 1770818479.89577,
+  "metadata": {}
+}

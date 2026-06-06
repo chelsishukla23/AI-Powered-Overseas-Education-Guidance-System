@@ -1,0 +1,13 @@
+﻿curl.exe :   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+At line:1 char:1
++ curl.exe -X POST http://localhost:8000/chat/start -H "Content-Type: a ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  % Total    % ...  Time  Current:String) [], RemoteE 
+   xception
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100   151  100   149  100     2    719      9 --:--:-- --:--:-- --:--:--   729
+{"session_id":"b1afc29d-5c99-4787-a23e-d025446e4cfc","message":"Chat session created successfully. You can now send messages using this session_id."}

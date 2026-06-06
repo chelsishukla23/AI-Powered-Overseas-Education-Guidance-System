@@ -1,0 +1,144 @@
+{
+  "session_id": "8422e339-1daa-4d82-8461-79477b1e2603",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "What GRE score do I need for MIT?",
+      "timestamp": 1770819023.6149764,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about Massachusetts Institute of Technology, UCSD, George Mason University: \u2022 Q: What is a good GRE score?\nA: For competitive programs, aim for 320+ (Verbal + Quantitative combined). \u2022 Top tier universities often see average scores of 325+. \u2022 University: Massachusetts Institute of Technology. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Science in Computer Science. These programs are available in: USA. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1770819023.6182613,
+      "metadata": {
+        "sources": [
+          {
+            "id": "faq_2",
+            "source": "FAQ: Test Scores",
+            "excerpt": "Q: What is a good GRE score?\nA: For competitive programs, aim for 320+ (Verbal + Quantitative combined). Top tier universities often see average scores of 325+. The Analytical Writing score should be ...",
+            "score": 0.646,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "prog_001",
+            "source": "Program: Massachusetts Institute of Technology - Master of Science in Computer Science",
+            "excerpt": "University: Massachusetts Institute of Technology. Program: Master of Science in Computer Science. Country: USA. Description: MIT's CS program offers cutting-edge research in AI, systems, and theory. ...",
+            "score": 0.576,
+            "url": "https://www.eecs.mit.edu",
+            "program_id": "prog_001",
+            "university": "Massachusetts Institute of Technology",
+            "source_type": "program"
+          },
+          {
+            "id": "stats_ucsd",
+            "source": "Admissions Data: UCSD",
+            "excerpt": "Admission Statistics for UCSD:. Average accepted GPA: 3.88. Average GRE Verbal: 160. Average GRE Quant: 164. Average Total GRE: 324. Average GRE Analytical: 4.1. Based on 171 admission records....",
+            "score": 0.546,
+            "url": "",
+            "program_id": "",
+            "university": "UCSD",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_stanford_university",
+            "source": "Admissions Data: Stanford University",
+            "excerpt": "Admission Statistics for Stanford University:. Average accepted GPA: 3.84. Average GRE Verbal: 156. Average GRE Quant: 166. Average Total GRE: 322. Average GRE Analytical: 4.4. Based on 702 admission ...",
+            "score": 0.545,
+            "url": "",
+            "program_id": "",
+            "university": "Stanford University",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_george_mason_university",
+            "source": "Admissions Data: George Mason University",
+            "excerpt": "Admission Statistics for George Mason University:. Average accepted GPA: 3.57. Average GRE Verbal: 155. Average GRE Quant: 158. Average Total GRE: 313. Average GRE Analytical: 4.1. Based on 111 admiss...",
+            "score": 0.544,
+            "url": "",
+            "program_id": "",
+            "university": "George Mason University",
+            "source_type": "statistics"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "Tell me more about Master of Science in Computer Science",
+      "timestamp": 1770819024.8859935,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about Technical University of Munich, ETH Zurich, Nanyang Technological University: \u2022 University: Technical University of Munich. \u2022 Program: Master of Science in Informatics. \u2022 University: Nanyang Technological University. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Philosophy in Advanced Computer Science, Master of Science in Computer Science, Master of Science in Informatics. These programs are available in: Singapore, Canada, UK. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1770819024.8918977,
+      "metadata": {
+        "sources": [
+          {
+            "id": "prog_008",
+            "source": "Program: Technical University of Munich - Master of Science in Informatics",
+            "excerpt": "University: Technical University of Munich. Program: Master of Science in Informatics. Country: Germany. Description: TUM offers comprehensive CS program with specializations in software engineering a...",
+            "score": 0.515,
+            "url": "https://www.in.tum.de",
+            "program_id": "prog_008",
+            "university": "Technical University of Munich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_012",
+            "source": "Program: Nanyang Technological University - Master of Science in Computer Science",
+            "excerpt": "University: Nanyang Technological University. Program: Master of Science in Computer Science. Country: Singapore. Description: NTU CS program focuses on software systems, AI, and cybersecurity. Modern...",
+            "score": 0.491,
+            "url": "https://www.ntu.edu.sg/scse",
+            "program_id": "prog_012",
+            "university": "Nanyang Technological University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_007",
+            "source": "Program: ETH Zurich - Master of Science in Computer Science",
+            "excerpt": "University: ETH Zurich. Program: Master of Science in Computer Science. Country: Switzerland. Description: ETH Zurich provides world-class CS education with focus on algorithms, systems, and AI. Low t...",
+            "score": 0.489,
+            "url": "https://inf.ethz.ch",
+            "program_id": "prog_007",
+            "university": "ETH Zurich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_005",
+            "source": "Program: University of Toronto - Master of Science in Computer Science",
+            "excerpt": "University: University of Toronto. Program: Master of Science in Computer Science. Country: Canada. Description: U of T offers research-oriented CS program with strengths in AI, ML, and computer graph...",
+            "score": 0.485,
+            "url": "https://web.cs.toronto.edu",
+            "program_id": "prog_005",
+            "university": "University of Toronto",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_009",
+            "source": "Program: University of Cambridge - Master of Philosophy in Advanced Computer Science",
+            "excerpt": "University: University of Cambridge. Program: Master of Philosophy in Advanced Computer Science. Country: UK. Description: Cambridge MPhil provides research-intensive training in CS with emphasis on d...",
+            "score": 0.476,
+            "url": "https://www.cl.cam.ac.uk",
+            "program_id": "prog_009",
+            "university": "University of Cambridge",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1770819022.0086198,
+  "last_activity": 1770819024.8919022,
+  "metadata": {}
+}

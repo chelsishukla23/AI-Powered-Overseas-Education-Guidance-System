@@ -1,0 +1,345 @@
+{
+  "session_id": "2aefc534-445b-4468-ac37-256a9a72d14b",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "What are the top universities for Computer Science?",
+      "timestamp": 1770444012.2482615,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about ETH Zurich, Stanford University, Carnegie Mellon University: \u2022 University: ETH Zurich. \u2022 Program: Master of Science in Computer Science. \u2022 University: Carnegie Mellon University. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Science in Computer Science, Master of Science in Informatics. These programs are available in: USA, Canada, Switzerland. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1770444012.2517257,
+      "metadata": {
+        "sources": [
+          {
+            "id": "prog_007",
+            "source": "Program: ETH Zurich - Master of Science in Computer Science",
+            "excerpt": "University: ETH Zurich. Program: Master of Science in Computer Science. Country: Switzerland. Description: ETH Zurich provides world-class CS education with focus on algorithms, systems, and AI. Low t...",
+            "score": 0.611,
+            "url": "https://inf.ethz.ch",
+            "program_id": "prog_007",
+            "university": "ETH Zurich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_003",
+            "source": "Program: Carnegie Mellon University - Master of Science in Computer Science",
+            "excerpt": "University: Carnegie Mellon University. Program: Master of Science in Computer Science. Country: USA. Description: CMU offers specialized tracks in ML, robotics, and software engineering. Known for ri...",
+            "score": 0.608,
+            "url": "https://www.cs.cmu.edu",
+            "program_id": "prog_003",
+            "university": "Carnegie Mellon University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_008",
+            "source": "Program: Technical University of Munich - Master of Science in Informatics",
+            "excerpt": "University: Technical University of Munich. Program: Master of Science in Informatics. Country: Germany. Description: TUM offers comprehensive CS program with specializations in software engineering a...",
+            "score": 0.601,
+            "url": "https://www.in.tum.de",
+            "program_id": "prog_008",
+            "university": "Technical University of Munich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_002",
+            "source": "Program: Stanford University - Master of Science in Computer Science",
+            "excerpt": "University: Stanford University. Program: Master of Science in Computer Science. Country: USA. Description: Stanford CS provides comprehensive training in software systems, AI, and HCI. Located in Sil...",
+            "score": 0.597,
+            "url": "https://cs.stanford.edu",
+            "program_id": "prog_002",
+            "university": "Stanford University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_005",
+            "source": "Program: University of Toronto - Master of Science in Computer Science",
+            "excerpt": "University: University of Toronto. Program: Master of Science in Computer Science. Country: Canada. Description: U of T offers research-oriented CS program with strengths in AI, ML, and computer graph...",
+            "score": 0.583,
+            "url": "https://web.cs.toronto.edu",
+            "program_id": "prog_005",
+            "university": "University of Toronto",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "Tell me more about Master of Science in Computer Science",
+      "timestamp": 1770444027.5423224,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about ETH Zurich, Technical University of Munich, Nanyang Technological University: \u2022 University: Technical University of Munich. \u2022 Program: Master of Science in Informatics. \u2022 University: Nanyang Technological University. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Science in Informatics, Master of Philosophy in Advanced Computer Science, Master of Science in Computer Science. These programs are available in: Germany, Canada, Switzerland. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1770444027.5443492,
+      "metadata": {
+        "sources": [
+          {
+            "id": "prog_008",
+            "source": "Program: Technical University of Munich - Master of Science in Informatics",
+            "excerpt": "University: Technical University of Munich. Program: Master of Science in Informatics. Country: Germany. Description: TUM offers comprehensive CS program with specializations in software engineering a...",
+            "score": 0.515,
+            "url": "https://www.in.tum.de",
+            "program_id": "prog_008",
+            "university": "Technical University of Munich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_012",
+            "source": "Program: Nanyang Technological University - Master of Science in Computer Science",
+            "excerpt": "University: Nanyang Technological University. Program: Master of Science in Computer Science. Country: Singapore. Description: NTU CS program focuses on software systems, AI, and cybersecurity. Modern...",
+            "score": 0.491,
+            "url": "https://www.ntu.edu.sg/scse",
+            "program_id": "prog_012",
+            "university": "Nanyang Technological University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_007",
+            "source": "Program: ETH Zurich - Master of Science in Computer Science",
+            "excerpt": "University: ETH Zurich. Program: Master of Science in Computer Science. Country: Switzerland. Description: ETH Zurich provides world-class CS education with focus on algorithms, systems, and AI. Low t...",
+            "score": 0.489,
+            "url": "https://inf.ethz.ch",
+            "program_id": "prog_007",
+            "university": "ETH Zurich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_005",
+            "source": "Program: University of Toronto - Master of Science in Computer Science",
+            "excerpt": "University: University of Toronto. Program: Master of Science in Computer Science. Country: Canada. Description: U of T offers research-oriented CS program with strengths in AI, ML, and computer graph...",
+            "score": 0.485,
+            "url": "https://web.cs.toronto.edu",
+            "program_id": "prog_005",
+            "university": "University of Toronto",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_009",
+            "source": "Program: University of Cambridge - Master of Philosophy in Advanced Computer Science",
+            "excerpt": "University: University of Cambridge. Program: Master of Philosophy in Advanced Computer Science. Country: UK. Description: Cambridge MPhil provides research-intensive training in CS with emphasis on d...",
+            "score": 0.476,
+            "url": "https://www.cl.cam.ac.uk",
+            "program_id": "prog_009",
+            "university": "University of Cambridge",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "What scholarships are available in Germany?",
+      "timestamp": 1770444029.3168948,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about KTH Royal Institute of Technology, Technical University of Munich, ETH Zurich: \u2022 Q: Can I get a scholarship?\nA: Many universities offer merit-based assistantships, fellowships, and scholarships. \u2022 International students can get tuition waivers plus stipends through TA/RA positions. \u2022 Program: Master of Science in Computer Science. \u2022 University: KTH Royal Institute of Technology. \nRelevant programs include: Master of Science in Computer Science, Master of Science in Informatics. These programs are available in: Germany, Switzerland, Sweden. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1770444029.3185923,
+      "metadata": {
+        "sources": [
+          {
+            "id": "faq_7",
+            "source": "FAQ: Funding",
+            "excerpt": "Q: Can I get a scholarship?\nA: Many universities offer merit-based assistantships, fellowships, and scholarships. International students can get tuition waivers plus stipends through TA/RA positions. ...",
+            "score": 0.513,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "prog_020",
+            "source": "Program: EPFL - Master of Science in Computer Science",
+            "excerpt": "University: EPFL. Program: Master of Science in Computer Science. Country: Switzerland. Description: EPFL provides cutting-edge research environment with low tuition. English-taught with international...",
+            "score": 0.376,
+            "url": "https://ic.epfl.ch",
+            "program_id": "prog_020",
+            "university": "EPFL",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_030",
+            "source": "Program: KTH Royal Institute of Technology - Master of Science in Computer Science",
+            "excerpt": "University: KTH Royal Institute of Technology. Program: Master of Science in Computer Science. Country: Sweden. Description: KTH provides innovative CS program in Stockholm with no tuition for EU stud...",
+            "score": 0.37,
+            "url": "https://www.kth.se/en/studies/master/computer-science",
+            "program_id": "prog_030",
+            "university": "KTH Royal Institute of Technology",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_007",
+            "source": "Program: ETH Zurich - Master of Science in Computer Science",
+            "excerpt": "University: ETH Zurich. Program: Master of Science in Computer Science. Country: Switzerland. Description: ETH Zurich provides world-class CS education with focus on algorithms, systems, and AI. Low t...",
+            "score": 0.368,
+            "url": "https://inf.ethz.ch",
+            "program_id": "prog_007",
+            "university": "ETH Zurich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_008",
+            "source": "Program: Technical University of Munich - Master of Science in Informatics",
+            "excerpt": "University: Technical University of Munich. Program: Master of Science in Informatics. Country: Germany. Description: TUM offers comprehensive CS program with specializations in software engineering a...",
+            "score": 0.35,
+            "url": "https://www.in.tum.de",
+            "program_id": "prog_008",
+            "university": "Technical University of Munich",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "What are the admission requirements for KTH Royal Institute of Technology?",
+      "timestamp": 1770444048.7623072,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about KTH Royal Institute of Technology, Nanyang Technological University, Seoul National University: \u2022 University: KTH Royal Institute of Technology. \u2022 Program: Master of Science in Computer Science. \u2022 University: Nanyang Technological University. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Science in Computer Science, Master of Computing. These programs are available in: Singapore, South Korea, Sweden. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1770444048.7652786,
+      "metadata": {
+        "sources": [
+          {
+            "id": "prog_030",
+            "source": "Program: KTH Royal Institute of Technology - Master of Science in Computer Science",
+            "excerpt": "University: KTH Royal Institute of Technology. Program: Master of Science in Computer Science. Country: Sweden. Description: KTH provides innovative CS program in Stockholm with no tuition for EU stud...",
+            "score": 0.642,
+            "url": "https://www.kth.se/en/studies/master/computer-science",
+            "program_id": "prog_030",
+            "university": "KTH Royal Institute of Technology",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_012",
+            "source": "Program: Nanyang Technological University - Master of Science in Computer Science",
+            "excerpt": "University: Nanyang Technological University. Program: Master of Science in Computer Science. Country: Singapore. Description: NTU CS program focuses on software systems, AI, and cybersecurity. Modern...",
+            "score": 0.476,
+            "url": "https://www.ntu.edu.sg/scse",
+            "program_id": "prog_012",
+            "university": "Nanyang Technological University",
+            "source_type": "program"
+          },
+          {
+            "id": "faq_5",
+            "source": "FAQ: Documents",
+            "excerpt": "Q: What documents do I need?\nA: Typical requirements: Official transcripts, GRE scores, 3 recommendation letters, Statement of Purpose, Resume/CV, and English proficiency test (TOEFL/IELTS) if applica...",
+            "score": 0.474,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "prog_028",
+            "source": "Program: Seoul National University - Master of Science in Computer Science",
+            "excerpt": "University: Seoul National University. Program: Master of Science in Computer Science. Country: South Korea. Description: SNU CS provides strong fundamentals with focus on systems and AI. Growing tech...",
+            "score": 0.463,
+            "url": "http://cse.snu.ac.kr",
+            "program_id": "prog_028",
+            "university": "Seoul National University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_011",
+            "source": "Program: National University of Singapore - Master of Computing",
+            "excerpt": "University: National University of Singapore. Program: Master of Computing. Country: Singapore. Description: NUS Computing provides strong foundation in CS with Asian tech industry connections. Afford...",
+            "score": 0.44,
+            "url": "http://www.comp.nus.edu.sg",
+            "program_id": "prog_011",
+            "university": "National University of Singapore",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "What scholarships are available in Singapore?",
+      "timestamp": 1770444058.2924137,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about Peking University, Nanyang Technological University, Seoul National University: \u2022 University: National University of Singapore. \u2022 Program: Master of Computing. \u2022 Q: Can I get a scholarship?\nA: Many universities offer merit-based assistantships, fellowships, and scholarships. \u2022 International students can get tuition waivers plus stipends through TA/RA positions. \nRelevant programs include: Master of Science in Computer Science, Master of Computing. These programs are available in: South Korea, China, Singapore. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1770444058.295359,
+      "metadata": {
+        "sources": [
+          {
+            "id": "prog_011",
+            "source": "Program: National University of Singapore - Master of Computing",
+            "excerpt": "University: National University of Singapore. Program: Master of Computing. Country: Singapore. Description: NUS Computing provides strong foundation in CS with Asian tech industry connections. Afford...",
+            "score": 0.642,
+            "url": "http://www.comp.nus.edu.sg",
+            "program_id": "prog_011",
+            "university": "National University of Singapore",
+            "source_type": "program"
+          },
+          {
+            "id": "faq_7",
+            "source": "FAQ: Funding",
+            "excerpt": "Q: Can I get a scholarship?\nA: Many universities offer merit-based assistantships, fellowships, and scholarships. International students can get tuition waivers plus stipends through TA/RA positions. ...",
+            "score": 0.542,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "prog_012",
+            "source": "Program: Nanyang Technological University - Master of Science in Computer Science",
+            "excerpt": "University: Nanyang Technological University. Program: Master of Science in Computer Science. Country: Singapore. Description: NTU CS program focuses on software systems, AI, and cybersecurity. Modern...",
+            "score": 0.532,
+            "url": "https://www.ntu.edu.sg/scse",
+            "program_id": "prog_012",
+            "university": "Nanyang Technological University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_027",
+            "source": "Program: Peking University - Master of Science in Computer Science",
+            "excerpt": "University: Peking University. Program: Master of Science in Computer Science. Country: China. Description: PKU CS offers comprehensive curriculum with research opportunities in Beijing's tech hub. In...",
+            "score": 0.49,
+            "url": "https://eecs.pku.edu.cn",
+            "program_id": "prog_027",
+            "university": "Peking University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_028",
+            "source": "Program: Seoul National University - Master of Science in Computer Science",
+            "excerpt": "University: Seoul National University. Program: Master of Science in Computer Science. Country: South Korea. Description: SNU CS provides strong fundamentals with focus on systems and AI. Growing tech...",
+            "score": 0.447,
+            "url": "http://cse.snu.ac.kr",
+            "program_id": "prog_028",
+            "university": "Seoul National University",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1770443957.3472972,
+  "last_activity": 1770444058.2953615,
+  "metadata": {}
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graduate Universities</title>
+    
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/css/bootstrap.min.css" integrity="sha384-PsH8R72JQ3SOdhVi3uxftmaW6Vc51MKb0q5P2rRUpPvrszuE4W1povHYgTpBfshb" crossorigin="anonymous">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="http://getbootstrap.com/examples/jumbotron-narrow/jumbotron-narrow.css" rel="stylesheet">
+
+</head>
+  <body>
+
+    <div class="container">
+      <nav class="navbar navbar-expand-md navbar-dark bg-dark" style="border-radius: 10px; margin-bottom: 20px;">
+            <h3 class="navbar-brand">
+                <i class="fas fa-graduation-cap"></i> Admission Analysis
+            </h3>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExample05">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarsExample05">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">
+                            <i class="fas fa-home"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/undergraduate">
+                            <i class="fas fa-university"></i> Undergraduate
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/graduate">
+                            <i class="fas fa-user-graduate"></i> Graduate
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a class="nav-link" href="/admission">
+                            <i class="fas fa-file-alt"></i> Admission Analysis <span class="sr-only">(current)</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/chatbot">
+                            <i class="fas fa-comments"></i> Chatbot
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+  </div>
+
+  <div class="container">
+    <div class="jumbotron">
+        <h3>Graduate Universities</h3>
+        <h4>Please Enter your GRE score and GPA</h4>
+        <p class="lead"></p>
+        <p>
+          <form action="/graduatealgo">
+            GRE Verbal Score:<br>
+           <input type="text" name="greV">
+           <br>
+           GRE Quantitative Score:<br>
+           <input type="text" name="greQ">
+           <br>
+           GRE Writing Score:<br>
+           <input type="text" name="greA">
+           <br>
+           Cumulative GPA of Undergraduate:<br>
+           <input type="text" name="cgpa">
+           <br><br>
+           <input type="submit" value="Submit">
+         </form> 
+        </p>
+    </div>
+
+    <footer class="footer">
+    </footer>
+  </div>
+  </body>
+</html>

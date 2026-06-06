@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Readiness Analysis</title>
+    
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/css/bootstrap.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        body {
+            padding-top: 20px;
+            padding-bottom: 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .analysis-container {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+        }
+        
+        .nav-tabs .nav-link {
+            color: #667eea;
+            font-weight: 600;
+        }
+        
+        .nav-tabs .nav-link.active {
+            background-color: #667eea;
+            color: white;
+        }
+        
+        .form-section {
+            margin-top: 20px;
+        }
+        
+        textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        .result-card {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+        
+        .score-display {
+            font-size: 48px;
+            font-weight: bold;
+            color: #667eea;
+            margin: 20px 0;
+        }
+        
+        .score-breakdown {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        
+        .score-item {
+            text-align: center;
+            padding: 15px;
+            min-width: 150px;
+        }
+        
+        .score-value {
+            font-size: 32px;
+            font-weight: bold;
+            color: #28a745;
+        }
+        
+        .score-label {
+            font-size: 14px;
+            color: #6c757d;
+            margin-top: 5px;
+        }
+        
+        .category-badge {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .category-safe {
+            background-color: #28a745;
+            color: white;
+        }
+        
+        .category-target {
+            background-color: #ffc107;
+            color: #333;
+        }
+        
+        .category-ambitious {
+            background-color: #dc3545;
+            color: white;
+        }
+        
+        .insight-section {
+            margin: 20px 0;
+        }
+        
+        .strength-item, .improvement-item {
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+        }
+        
+        .strength-item {
+            background-color: #d4edda;
+            border-left: 4px solid #28a745;
+        }
+        
+        .improvement-item {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+        }
+        
+        .action-plan {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .action-step {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border-left: 4px solid white;
+        }
+        
+        .loading-spinner {
+            display: none;
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .loading-spinner.active {
+            display: block;
+        }
+        
+        .btn-analyze {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 25px;
+            transition: transform 0.3s;
+        }
+        
+        .btn-analyze:hover {
+            transform: scale(1.05);
+            color: white;
+        }
+        
+        .error-message {
+            background-color: #f8d7da;
+            color: #721c24;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            display: none;
+        }
+        
+        .error-message.active {
+            display: block;
+        }
+        
+        #results {
+            display: none;
+        }
+        
+        #results.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="navbar navbar-expand-md navbar-dark bg-dark" style="border-radius: 10px; margin-bottom: 20px;">
+            <h3 class="navbar-brand">
+                <i class="fas fa-graduation-cap"></i> Admission Analysis
+            </h3>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExample05">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarsExample05">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">
+                            <i class="fas fa-home"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/undergraduate">
+                            <i class="fas fa-university"></i> Undergraduate
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/graduate">
+                            <i class="fas fa-user-graduate"></i> Graduate
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a class="nav-link" href="/admission">
+                            <i class="fas fa-file-alt"></i> Admission Analysis <span class="sr-only">(current)</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/chatbot">
+                            <i class="fas fa-comments"></i> Chatbot
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <div class="analysis-container">
+            <h2 class="text-center mb-4">
+                <i class="fas fa-chart-line"></i> 
+                Admission Readiness Analysis
+            </h2>
+            <p class="text-center text-muted">
+                Get AI-powered insights on your Statement of Purpose and Resume with detailed sentiment analysis
+            </p>
+
+            <!-- Text Input Form -->
+            <div>
+                    <form id="textForm" class="form-section">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="sopText">
+                                        <strong><i class="fas fa-file-alt"></i> Statement of Purpose</strong>
+                                    </label>
+                                    <textarea class="form-control" id="sopText" name="sop_text" 
+                                              placeholder="Enter your Statement of Purpose here... (minimum 50 characters)"></textarea>
+                                    <small class="form-text text-muted">Describe your motivation, goals, and why you're a good fit.</small>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="resumeText">
+                                        <strong><i class="fas fa-file-alt"></i> Resume/CV</strong>
+                                    </label>
+                                    <textarea class="form-control" id="resumeText" name="resume_text" 
+                                              placeholder="Enter your Resume/CV here... (minimum 50 characters)"></textarea>
+                                    <small class="form-text text-muted">Include education, experience, skills, and achievements.</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Academic Information -->
+                        <h5 class="mt-4 mb-3"><i class="fas fa-graduation-cap"></i> Academic Information (Optional)</h5>
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="form-group">
+                                    <label for="gpa">GPA</label>
+                                    <input type="number" class="form-control" id="gpa" name="gpa" 
+                                           step="0.01" min="0" max="4" placeholder="3.8">
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="form-group">
+                                    <label for="gpaScale">GPA Scale</label>
+                                    <input type="number" class="form-control" id="gpaScale" name="gpa_scale" 
+                                           step="0.1" value="4.0">
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="form-group">
+                                    <label for="greVerbal">GRE Verbal</label>
+                                    <input type="number" class="form-control" id="greVerbal" name="gre_verbal" 
+                                           min="130" max="170" placeholder="168">
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="form-group">
+                                    <label for="greQuant">GRE Quant</label>
+                                    <input type="number" class="form-control" id="greQuant" name="gre_quant" 
+                                           min="130" max="170" placeholder="170">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="form-group">
+                                    <label for="toefl">TOEFL</label>
+                                    <input type="number" class="form-control" id="toefl" name="toefl" 
+                                           min="0" max="120" placeholder="115">
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="form-group">
+                                    <label for="programType">Program Type</label>
+                                    <select class="form-control" id="programType" name="program_type">
+                                        <option value="PhD">PhD</option>
+                                        <option value="Masters">Masters</option>
+                                        <option value="graduate">Graduate</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="form-group">
+                                    <label for="countries">Target Countries</label>
+                                    <input type="text" class="form-control" id="countries" name="target_countries" 
+                                           placeholder="USA, UK, Canada">
+                                    <small class="form-text text-muted">Comma-separated</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-center mt-4">
+                            <button type="submit" class="btn btn-analyze">
+                                <i class="fas fa-magic"></i> Analyze Application
+                            </button>
+                        </div>
+                    </form>
+            </div>
+
+            <!-- Loading Spinner -->
+            <div class="loading-spinner" id="loadingSpinner">
+                <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;">
+                    <span class="sr-only">Analyzing...</span>
+                </div>
+                <p class="mt-3"><strong>Analyzing your application...</strong></p>
+                <p class="text-muted">This may take a few seconds</p>
+            </div>
+
+            <!-- Error Message -->
+            <div class="error-message" id="errorMessage"></div>
+
+            <!-- Results Section -->
+            <div id="results" class="mt-5">
+                <hr class="my-5">
+                
+                <!-- Overall Score -->
+                <div class="text-center">
+                    <h3>Your Admission Readiness Score</h3>
+                    <div class="score-display" id="unifiedScore">--</div>
+                    <div>
+                        <span class="category-badge" id="categoryBadge">--</span>
+                    </div>
+                </div>
+
+                <!-- Score Breakdown -->
+                <div class="score-breakdown">
+                    <div class="score-item">
+                        <div class="score-value" id="sopScore">--</div>
+                        <div class="score-label">SOP Score</div>
+                    </div>
+                    <div class="score-item">
+                        <div class="score-value" id="resumeScore">--</div>
+                        <div class="score-label">Resume Score</div>
+                    </div>
+                    <div class="score-item">
+                        <div class="score-value" id="academicScore">--</div>
+                        <div class="score-label">Academic Score</div>
+                    </div>
+                </div>
+
+                <!-- SOP Analysis -->
+                <div class="result-card">
+                    <h4><i class="fas fa-file-alt text-primary"></i> Statement of Purpose Analysis</h4>
+                    <div class="row mt-3">
+                        <div class="col-md-3">
+                            <strong>Motivation:</strong>
+                            <div class="score-value" style="font-size: 24px;" id="motivationScore">--</div>
+                        </div>
+                        <div class="col-md-3">
+                            <strong>Goal Clarity:</strong>
+                            <div class="score-value" style="font-size: 24px;" id="goalScore">--</div>
+                        </div>
+                        <div class="col-md-3">
+                            <strong>Confidence:</strong>
+                            <div class="score-value" style="font-size: 24px;" id="confidenceScore">--</div>
+                        </div>
+                        <div class="col-md-3">
+                            <strong>Positivity:</strong>
+                            <div class="score-value" style="font-size: 24px;" id="positivityScore">--</div>
+                        </div>
+                    </div>
+                    <div class="mt-3">
+                        <strong>Overall Tone:</strong> <span id="overallTone" class="badge badge-info">--</span>
+                    </div>
+                </div>
+
+                <!-- Resume Analysis -->
+                <div class="result-card">
+                    <h4><i class="fas fa-file-alt text-success"></i> Resume/CV Analysis</h4>
+                    <div class="row mt-3">
+                        <div class="col-md-4">
+                            <strong>Action Verbs:</strong>
+                            <div class="score-value" style="font-size: 24px; color: #17a2b8;" id="actionVerbs">--</div>
+                        </div>
+                        <div class="col-md-4">
+                            <strong>Impact Words:</strong>
+                            <div class="score-value" style="font-size: 24px; color: #17a2b8;" id="impactWords">--</div>
+                        </div>
+                        <div class="col-md-4">
+                            <strong>Quantifications:</strong>
+                            <div class="score-value" style="font-size: 24px; color: #17a2b8;" id="quantifications">--</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Insights -->
+                <div class="insight-section">
+                    <h4><i class="fas fa-lightbulb text-warning"></i> Key Insights</h4>
+                    
+                    <div class="mt-3">
+                        <h5><i class="fas fa-check-circle text-success"></i> Strengths</h5>
+                        <div id="strengths"></div>
+                    </div>
+
+                    <div class="mt-4" id="improvementsSection">
+                        <h5><i class="fas fa-exclamation-circle text-warning"></i> Areas for Improvement</h5>
+                        <div id="improvements"></div>
+                    </div>
+                </div>
+
+                <!-- Action Plan -->
+                <div class="action-plan">
+                    <h4><i class="fas fa-tasks"></i> Action Plan</h4>
+                    <p>Follow these steps to improve your application:</p>
+                    <div id="actionPlan"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.3/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/js/bootstrap.min.js"></script>
+    
+    <script>
+        // Handle text form submission
+        document.getElementById('textForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            // Validate inputs
+            const sopText = document.getElementById('sopText').value.trim();
+            const resumeText = document.getElementById('resumeText').value.trim();
+            
+            if (!sopText || !resumeText) {
+                showError('Please enter both Statement of Purpose and Resume text');
+                return;
+            }
+            
+            if (sopText.length < 50 || resumeText.length < 50) {
+                showError('Both SOP and Resume must be at least 50 characters long');
+                return;
+            }
+            
+            // Prepare data
+            const data = {
+                sop_text: sopText,
+                resume_text: resumeText
+            };
+            
+            // Add optional fields
+            const gpa = document.getElementById('gpa').value;
+            const gpaScale = document.getElementById('gpaScale').value;
+            const greVerbal = document.getElementById('greVerbal').value;
+            const greQuant = document.getElementById('greQuant').value;
+            const toefl = document.getElementById('toefl').value;
+            const programType = document.getElementById('programType').value;
+            const countries = document.getElementById('countries').value;
+            
+            if (gpa) data.gpa = parseFloat(gpa);
+            if (gpaScale) data.gpa_scale = parseFloat(gpaScale);
+            if (greVerbal) data.gre_verbal = parseInt(greVerbal);
+            if (greQuant) data.gre_quant = parseInt(greQuant);
+            if (toefl) data.toefl = parseInt(toefl);
+            if (programType) data.program_type = programType;
+            if (countries) data.target_countries = countries.split(',').map(c => c.trim());
+            
+            // Submit
+            await submitAnalysis('/admission/analyze-text', data, false);
+        });
+        
+
+        
+        // Submit analysis request
+        async function submitAnalysis(url, data, isFormData) {
+            // Show loading
+            document.getElementById('loadingSpinner').classList.add('active');
+            document.getElementById('results').classList.remove('active');
+            document.getElementById('errorMessage').classList.remove('active');
+            
+            try {
+                const options = {
+                    method: 'POST',
+                    body: isFormData ? data : JSON.stringify(data)
+                };
+                
+                if (!isFormData) {
+                    options.headers = {
+                        'Content-Type': 'application/json'
+                    };
+                }
+                
+                const response = await fetch(url, options);
+                const result = await response.json();
+                
+                if (!response.ok) {
+                    throw new Error(result.error || result.detail || 'Analysis failed');
+                }
+                
+                if (result.success) {
+                    displayResults(result.data);
+                } else {
+                    throw new Error(result.error || 'Analysis failed');
+                }
+            } catch (error) {
+                showError(error.message);
+            } finally {
+                document.getElementById('loadingSpinner').classList.remove('active');
+            }
+        }
+        
+        // Display results
+        function displayResults(data) {
+            // Overall scores
+            document.getElementById('unifiedScore').textContent = data.unified_score.toFixed(1);
+            document.getElementById('sopScore').textContent = data.scores.sop.toFixed(1);
+            document.getElementById('resumeScore').textContent = data.scores.resume.toFixed(1);
+            document.getElementById('academicScore').textContent = data.scores.academic.toFixed(1);
+            
+            // Category badge
+            const categoryBadge = document.getElementById('categoryBadge');
+            categoryBadge.textContent = data.category;
+            categoryBadge.className = 'category-badge category-' + data.category.toLowerCase();
+            
+            // SOP Analysis
+            document.getElementById('motivationScore').textContent = data.sop_analysis.motivation.toFixed(1);
+            document.getElementById('goalScore').textContent = data.sop_analysis.goal_clarity.toFixed(1);
+            document.getElementById('confidenceScore').textContent = data.sop_analysis.confidence.toFixed(1);
+            document.getElementById('positivityScore').textContent = data.sop_analysis.positivity.toFixed(1);
+            document.getElementById('overallTone').textContent = data.sop_analysis.overall_tone;
+            
+            // Resume Analysis
+            document.getElementById('actionVerbs').textContent = data.resume_analysis.action_verbs;
+            document.getElementById('impactWords').textContent = data.resume_analysis.impact_words;
+            document.getElementById('quantifications').textContent = data.resume_analysis.quantifications;
+            
+            // Strengths
+            const strengthsDiv = document.getElementById('strengths');
+            strengthsDiv.innerHTML = '';
+            data.insights.strengths.forEach(strength => {
+                const div = document.createElement('div');
+                div.className = 'strength-item';
+                div.innerHTML = '<i class="fas fa-check"></i> ' + strength;
+                strengthsDiv.appendChild(div);
+            });
+            
+            // Improvements
+            const improvementsDiv = document.getElementById('improvements');
+            if (data.insights.improvements && data.insights.improvements.length > 0) {
+                document.getElementById('improvementsSection').style.display = 'block';
+                improvementsDiv.innerHTML = '';
+                data.insights.improvements.forEach(improvement => {
+                    const div = document.createElement('div');
+                    div.className = 'improvement-item';
+                    div.innerHTML = '<strong>' + improvement.priority + ' Priority:</strong> ' + 
+                                  improvement.area + '<br><small>' + improvement.action + '</small>';
+                    improvementsDiv.appendChild(div);
+                });
+            } else {
+                document.getElementById('improvementsSection').style.display = 'none';
+            }
+            
+            // Action Plan
+            const actionPlanDiv = document.getElementById('actionPlan');
+            actionPlanDiv.innerHTML = '';
+            data.insights.action_plan.forEach(action => {
+                const div = document.createElement('div');
+                div.className = 'action-step';
+                div.innerHTML = '<strong>Step ' + action.step + ':</strong> ' + action.area +
+                              '<br>' + action.action +
+                              '<br><small><i class="fas fa-chart-line"></i> Impact: ' + action.estimated_impact + '</small>';
+                actionPlanDiv.appendChild(div);
+            });
+            
+            // Show results
+            document.getElementById('results').classList.add('active');
+            
+            // Scroll to results
+            document.getElementById('results').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        // Show error message
+        function showError(message) {
+            const errorDiv = document.getElementById('errorMessage');
+            errorDiv.textContent = message;
+            errorDiv.classList.add('active');
+            
+            setTimeout(() => {
+                errorDiv.classList.remove('active');
+            }, 5000);
+        }
+    </script>
+</body>
+</html>

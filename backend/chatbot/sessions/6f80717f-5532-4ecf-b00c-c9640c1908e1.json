@@ -1,0 +1,211 @@
+{
+  "session_id": "6f80717f-5532-4ecf-b00c-c9640c1908e1",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "What are the top universities for Computer Science?",
+      "timestamp": 1769682157.7698774,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about Technical University of Munich, University of Toronto, Carnegie Mellon University: \u2022 University: ETH Zurich. \u2022 Program: Master of Science in Computer Science. \u2022 University: Carnegie Mellon University. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Science in Computer Science, Master of Science in Informatics. These programs are available in: Canada, Switzerland, USA. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1769682157.7712436,
+      "metadata": {
+        "sources": [
+          {
+            "id": "prog_007",
+            "source": "Program: ETH Zurich - Master of Science in Computer Science",
+            "excerpt": "University: ETH Zurich. Program: Master of Science in Computer Science. Country: Switzerland. Description: ETH Zurich provides world-class CS education with focus on algorithms, systems, and AI. Low t...",
+            "score": 0.611,
+            "url": "https://inf.ethz.ch",
+            "program_id": "prog_007",
+            "university": "ETH Zurich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_003",
+            "source": "Program: Carnegie Mellon University - Master of Science in Computer Science",
+            "excerpt": "University: Carnegie Mellon University. Program: Master of Science in Computer Science. Country: USA. Description: CMU offers specialized tracks in ML, robotics, and software engineering. Known for ri...",
+            "score": 0.608,
+            "url": "https://www.cs.cmu.edu",
+            "program_id": "prog_003",
+            "university": "Carnegie Mellon University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_008",
+            "source": "Program: Technical University of Munich - Master of Science in Informatics",
+            "excerpt": "University: Technical University of Munich. Program: Master of Science in Informatics. Country: Germany. Description: TUM offers comprehensive CS program with specializations in software engineering a...",
+            "score": 0.601,
+            "url": "https://www.in.tum.de",
+            "program_id": "prog_008",
+            "university": "Technical University of Munich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_002",
+            "source": "Program: Stanford University - Master of Science in Computer Science",
+            "excerpt": "University: Stanford University. Program: Master of Science in Computer Science. Country: USA. Description: Stanford CS provides comprehensive training in software systems, AI, and HCI. Located in Sil...",
+            "score": 0.597,
+            "url": "https://cs.stanford.edu",
+            "program_id": "prog_002",
+            "university": "Stanford University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_005",
+            "source": "Program: University of Toronto - Master of Science in Computer Science",
+            "excerpt": "University: University of Toronto. Program: Master of Science in Computer Science. Country: Canada. Description: U of T offers research-oriented CS program with strengths in AI, ML, and computer graph...",
+            "score": 0.583,
+            "url": "https://web.cs.toronto.edu",
+            "program_id": "prog_005",
+            "university": "University of Toronto",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "What are the admission requirements for Carnegie Mellon University?",
+      "timestamp": 1769682162.64133,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about Carnegie Mellon University (CMU), Carnegie Mellon University, Carnegie  Mellon University (CMU): \u2022 Admission Statistics for Carnegie Mellon University:. \u2022 Average accepted GPA: 3. \u2022 Admission Statistics for Carnegie Mellon University (CMU):. \u2022 Average accepted GPA: 3. \nRelevant programs include: Master of Science in Computer Science. These programs are available in: USA. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1769682162.6427014,
+      "metadata": {
+        "sources": [
+          {
+            "id": "stats_carnegie_mellon_university",
+            "source": "Admissions Data: Carnegie Mellon University",
+            "excerpt": "Admission Statistics for Carnegie Mellon University:. Average accepted GPA: 3.79. Average GRE Verbal: 158. Average GRE Quant: 165. Average Total GRE: 323. Average GRE Analytical: 4.1. Based on 402 adm...",
+            "score": 0.678,
+            "url": "",
+            "program_id": "",
+            "university": "Carnegie Mellon University",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_carnegie_mellon_university_(cmu)",
+            "source": "Admissions Data: Carnegie Mellon University (CMU)",
+            "excerpt": "Admission Statistics for Carnegie Mellon University (CMU):. Average accepted GPA: 3.81. Average GRE Verbal: 153. Average GRE Quant: 166. Average Total GRE: 319. Average GRE Analytical: 4.1. Based on 1...",
+            "score": 0.664,
+            "url": "",
+            "program_id": "",
+            "university": "Carnegie Mellon University (CMU)",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_carnegie__mellon_university_(cmu)",
+            "source": "Admissions Data: Carnegie  Mellon University (CMU)",
+            "excerpt": "Admission Statistics for Carnegie  Mellon University (CMU):. Average accepted GPA: 3.86. Average GRE Verbal: 160. Average GRE Quant: 165. Average Total GRE: 325. Average GRE Analytical: 4.1. Based on ...",
+            "score": 0.65,
+            "url": "",
+            "program_id": "",
+            "university": "Carnegie  Mellon University (CMU)",
+            "source_type": "statistics"
+          },
+          {
+            "id": "prog_003",
+            "source": "Program: Carnegie Mellon University - Master of Science in Computer Science",
+            "excerpt": "University: Carnegie Mellon University. Program: Master of Science in Computer Science. Country: USA. Description: CMU offers specialized tracks in ML, robotics, and software engineering. Known for ri...",
+            "score": 0.645,
+            "url": "https://www.cs.cmu.edu",
+            "program_id": "prog_003",
+            "university": "Carnegie Mellon University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_002",
+            "source": "Program: Stanford University - Master of Science in Computer Science",
+            "excerpt": "University: Stanford University. Program: Master of Science in Computer Science. Country: USA. Description: Stanford CS provides comprehensive training in software systems, AI, and HCI. Located in Sil...",
+            "score": 0.534,
+            "url": "https://cs.stanford.edu",
+            "program_id": "prog_002",
+            "university": "Stanford University",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "How can I improve my application profile?",
+      "timestamp": 1769682166.10661,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about Wayne State University, University of Oxford: \u2022 Q: What if my GPA is low?\nA: A lower GPA can be offset by: strong GRE scores, excellent recommendations, relevant work/research experience, and a compelling SOP explaining your academic growth. \u2022 University: University of Oxford. \u2022 Program: Master of Science in Computer Science. \u2022 Q: How competitive is admission?\nA: Acceptance rates vary widely: Top 10 programs may have 5-15% acceptance rates, while mid-tier programs range from 20-40%. \nRelevant programs include: Master of Science in Computer Science. These programs are available in: UK. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1769682166.1084602,
+      "metadata": {
+        "sources": [
+          {
+            "id": "faq_10",
+            "source": "FAQ: Profile",
+            "excerpt": "Q: What if my GPA is low?\nA: A lower GPA can be offset by: strong GRE scores, excellent recommendations, relevant work/research experience, and a compelling SOP explaining your academic growth....",
+            "score": 0.234,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "prog_019",
+            "source": "Program: University of Oxford - Master of Science in Computer Science",
+            "excerpt": "University: University of Oxford. Program: Master of Science in Computer Science. Country: UK. Description: Oxford MSc offers intensive one-year program with dissertation. Tutorial system provides per...",
+            "score": 0.219,
+            "url": "https://www.cs.ox.ac.uk",
+            "program_id": "prog_019",
+            "university": "University of Oxford",
+            "source_type": "program"
+          },
+          {
+            "id": "faq_15",
+            "source": "FAQ: Admissions",
+            "excerpt": "Q: How competitive is admission?\nA: Acceptance rates vary widely: Top 10 programs may have 5-15% acceptance rates, while mid-tier programs range from 20-40%. Your specific profile and program competit...",
+            "score": 0.198,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "faq_6",
+            "source": "FAQ: Profile",
+            "excerpt": "Q: How important is research experience?\nA: Very important for PhD and research-focused Master's programs. Aim for 1-2 years of research experience through internships, academic projects, or publicati...",
+            "score": 0.178,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "stats_wayne_state_university",
+            "source": "Admissions Data: Wayne State University",
+            "excerpt": "Admission Statistics for Wayne State University:. Average accepted GPA: 3.70. Average GRE Verbal: 151. Average GRE Quant: 153. Average Total GRE: 304. Average GRE Analytical: 4.0. Based on 105 admissi...",
+            "score": 0.175,
+            "url": "",
+            "program_id": "",
+            "university": "Wayne State University",
+            "source_type": "statistics"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1769682077.693239,
+  "last_activity": 1769682166.1084619,
+  "metadata": {}
+}

@@ -1,0 +1,77 @@
+{
+  "session_id": "63b8e02e-ebb3-40f4-91f5-cbe28f9c8765",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "What are the top universities?",
+      "timestamp": 1765023041.988022,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about University of Waterloo, Carnegie Mellon University, Imperial College London: \u2022 Q: What GPA do I need for top universities?\nA: Top universities typically require a GPA of 3. \u2022 University: Carnegie Mellon University. \u2022 Program: Master of Science in Computer Science. \u2022 Q: How do I choose between universities?\nA: Consider: Program ranking, research fit, location, cost, funding opportunities, career outcomes, and faculty expertise. \nRelevant programs include: Master of Science in Computing, Master of Science in Computer Science, Master of Mathematics in Computer Science. These programs are available in: UK, Canada, USA. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1765023041.9889905,
+      "metadata": {
+        "sources": [
+          {
+            "id": "faq_1",
+            "source": "FAQ: Admissions",
+            "excerpt": "Q: What GPA do I need for top universities?\nA: Top universities typically require a GPA of 3.5+ (on a 4.0 scale) or 8.5+ (on a 10.0 scale). However, GPA is just one factor - research experience, recom...",
+            "score": 0.516,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "prog_003",
+            "source": "Program: Carnegie Mellon University - Master of Science in Computer Science",
+            "excerpt": "University: Carnegie Mellon University. Program: Master of Science in Computer Science. Country: USA. Description: CMU offers specialized tracks in ML, robotics, and software engineering. Known for ri...",
+            "score": 0.477,
+            "url": "https://www.cs.cmu.edu",
+            "program_id": "prog_003",
+            "university": "Carnegie Mellon University",
+            "source_type": "program"
+          },
+          {
+            "id": "faq_9",
+            "source": "FAQ: Decision",
+            "excerpt": "Q: How do I choose between universities?\nA: Consider: Program ranking, research fit, location, cost, funding opportunities, career outcomes, and faculty expertise. Visit campuses if possible or attend...",
+            "score": 0.476,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "prog_010",
+            "source": "Program: Imperial College London - Master of Science in Computing",
+            "excerpt": "University: Imperial College London. Program: Master of Science in Computing. Country: UK. Description: Imperial offers specialized tracks in AI, ML, and software engineering. Strong industry links in...",
+            "score": 0.469,
+            "url": "https://www.imperial.ac.uk/computing",
+            "program_id": "prog_010",
+            "university": "Imperial College London",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_025",
+            "source": "Program: University of Waterloo - Master of Mathematics in Computer Science",
+            "excerpt": "University: University of Waterloo. Program: Master of Mathematics in Computer Science. Country: Canada. Description: Waterloo offers co-op programs with excellent industry placement. Strong in quantu...",
+            "score": 0.46,
+            "url": "https://cs.uwaterloo.ca",
+            "program_id": "prog_025",
+            "university": "University of Waterloo",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1765022987.3538706,
+  "last_activity": 1765023041.9889922,
+  "metadata": {}
+}

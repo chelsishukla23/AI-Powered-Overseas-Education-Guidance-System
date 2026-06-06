@@ -1,0 +1,412 @@
+{
+  "session_id": "08033755-9424-47fd-beeb-bc4567edea83",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "What are the top universities for Computer Science?",
+      "timestamp": 1769319780.9189417,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about University of Toronto, Technical University of Munich, Carnegie Mellon University: \u2022 University: ETH Zurich. \u2022 Program: Master of Science in Computer Science. \u2022 University: Carnegie Mellon University. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Science in Informatics, Master of Science in Computer Science. These programs are available in: Switzerland, Canada, USA. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1769319780.9210694,
+      "metadata": {
+        "sources": [
+          {
+            "id": "prog_007",
+            "source": "Program: ETH Zurich - Master of Science in Computer Science",
+            "excerpt": "University: ETH Zurich. Program: Master of Science in Computer Science. Country: Switzerland. Description: ETH Zurich provides world-class CS education with focus on algorithms, systems, and AI. Low t...",
+            "score": 0.611,
+            "url": "https://inf.ethz.ch",
+            "program_id": "prog_007",
+            "university": "ETH Zurich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_003",
+            "source": "Program: Carnegie Mellon University - Master of Science in Computer Science",
+            "excerpt": "University: Carnegie Mellon University. Program: Master of Science in Computer Science. Country: USA. Description: CMU offers specialized tracks in ML, robotics, and software engineering. Known for ri...",
+            "score": 0.608,
+            "url": "https://www.cs.cmu.edu",
+            "program_id": "prog_003",
+            "university": "Carnegie Mellon University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_008",
+            "source": "Program: Technical University of Munich - Master of Science in Informatics",
+            "excerpt": "University: Technical University of Munich. Program: Master of Science in Informatics. Country: Germany. Description: TUM offers comprehensive CS program with specializations in software engineering a...",
+            "score": 0.601,
+            "url": "https://www.in.tum.de",
+            "program_id": "prog_008",
+            "university": "Technical University of Munich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_002",
+            "source": "Program: Stanford University - Master of Science in Computer Science",
+            "excerpt": "University: Stanford University. Program: Master of Science in Computer Science. Country: USA. Description: Stanford CS provides comprehensive training in software systems, AI, and HCI. Located in Sil...",
+            "score": 0.597,
+            "url": "https://cs.stanford.edu",
+            "program_id": "prog_002",
+            "university": "Stanford University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_005",
+            "source": "Program: University of Toronto - Master of Science in Computer Science",
+            "excerpt": "University: University of Toronto. Program: Master of Science in Computer Science. Country: Canada. Description: U of T offers research-oriented CS program with strengths in AI, ML, and computer graph...",
+            "score": 0.583,
+            "url": "https://web.cs.toronto.edu",
+            "program_id": "prog_005",
+            "university": "University of Toronto",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "What are the admission requirements for Carnegie Mellon University?",
+      "timestamp": 1769319789.5525987,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about Carnegie Mellon University, Stanford University, Carnegie  Mellon University (CMU): \u2022 Admission Statistics for Carnegie Mellon University:. \u2022 Average accepted GPA: 3. \u2022 Admission Statistics for Carnegie Mellon University (CMU):. \u2022 Average accepted GPA: 3. \nRelevant programs include: Master of Science in Computer Science. These programs are available in: USA. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1769319789.5599983,
+      "metadata": {
+        "sources": [
+          {
+            "id": "stats_carnegie_mellon_university",
+            "source": "Admissions Data: Carnegie Mellon University",
+            "excerpt": "Admission Statistics for Carnegie Mellon University:. Average accepted GPA: 3.79. Average GRE Verbal: 158. Average GRE Quant: 165. Average Total GRE: 323. Average GRE Analytical: 4.1. Based on 402 adm...",
+            "score": 0.678,
+            "url": "",
+            "program_id": "",
+            "university": "Carnegie Mellon University",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_carnegie_mellon_university_(cmu)",
+            "source": "Admissions Data: Carnegie Mellon University (CMU)",
+            "excerpt": "Admission Statistics for Carnegie Mellon University (CMU):. Average accepted GPA: 3.81. Average GRE Verbal: 153. Average GRE Quant: 166. Average Total GRE: 319. Average GRE Analytical: 4.1. Based on 1...",
+            "score": 0.664,
+            "url": "",
+            "program_id": "",
+            "university": "Carnegie Mellon University (CMU)",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_carnegie__mellon_university_(cmu)",
+            "source": "Admissions Data: Carnegie  Mellon University (CMU)",
+            "excerpt": "Admission Statistics for Carnegie  Mellon University (CMU):. Average accepted GPA: 3.86. Average GRE Verbal: 160. Average GRE Quant: 165. Average Total GRE: 325. Average GRE Analytical: 4.1. Based on ...",
+            "score": 0.65,
+            "url": "",
+            "program_id": "",
+            "university": "Carnegie  Mellon University (CMU)",
+            "source_type": "statistics"
+          },
+          {
+            "id": "prog_003",
+            "source": "Program: Carnegie Mellon University - Master of Science in Computer Science",
+            "excerpt": "University: Carnegie Mellon University. Program: Master of Science in Computer Science. Country: USA. Description: CMU offers specialized tracks in ML, robotics, and software engineering. Known for ri...",
+            "score": 0.645,
+            "url": "https://www.cs.cmu.edu",
+            "program_id": "prog_003",
+            "university": "Carnegie Mellon University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_002",
+            "source": "Program: Stanford University - Master of Science in Computer Science",
+            "excerpt": "University: Stanford University. Program: Master of Science in Computer Science. Country: USA. Description: Stanford CS provides comprehensive training in software systems, AI, and HCI. Located in Sil...",
+            "score": 0.534,
+            "url": "https://cs.stanford.edu",
+            "program_id": "prog_002",
+            "university": "Stanford University",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "What documents do I need for applications?",
+      "timestamp": 1769319796.689688,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about Colorado State University: \u2022 Q: What documents do I need?\nA: Typical requirements: Official transcripts, GRE scores, 3 recommendation letters, Statement of Purpose, Resume/CV, and English proficiency test (TOEFL/IELTS) if applicable. \u2022 Q: What about visa requirements?\nA: After admission, you'll apply for F-1 (USA) or equivalent student visa. \u2022 You'll need: admission letter, I-20 form, financial proof, passport, and visa interview appointment. \u2022 Q: What GPA do I need for top universities?\nA: Top universities typically require a GPA of 3. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1769319796.6943488,
+      "metadata": {
+        "sources": [
+          {
+            "id": "faq_5",
+            "source": "FAQ: Documents",
+            "excerpt": "Q: What documents do I need?\nA: Typical requirements: Official transcripts, GRE scores, 3 recommendation letters, Statement of Purpose, Resume/CV, and English proficiency test (TOEFL/IELTS) if applica...",
+            "score": 0.63,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "faq_8",
+            "source": "FAQ: Visa",
+            "excerpt": "Q: What about visa requirements?\nA: After admission, you'll apply for F-1 (USA) or equivalent student visa. You'll need: admission letter, I-20 form, financial proof, passport, and visa interview appo...",
+            "score": 0.432,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "faq_1",
+            "source": "FAQ: Admissions",
+            "excerpt": "Q: What GPA do I need for top universities?\nA: Top universities typically require a GPA of 3.5+ (on a 4.0 scale) or 8.5+ (on a 10.0 scale). However, GPA is just one factor - research experience, recom...",
+            "score": 0.278,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "faq_4",
+            "source": "FAQ: Strategy",
+            "excerpt": "Q: How many universities should I apply to?\nA: We recommend applying to 6-10 universities with a mix of reach, target, and safety schools. This balances your chances while managing application costs a...",
+            "score": 0.23,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "stats_colorado_state_university",
+            "source": "Admissions Data: Colorado State University",
+            "excerpt": "Admission Statistics for Colorado State University:. Average accepted GPA: 3.66. Average GRE Verbal: 155. Average GRE Quant: 161. Average Total GRE: 316. Average GRE Analytical: 4.2. Based on 103 admi...",
+            "score": 0.201,
+            "url": "",
+            "program_id": "",
+            "university": "Colorado State University",
+            "source_type": "statistics"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "Tell me about visa requirements",
+      "timestamp": 1769319803.0239482,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the knowledge base, here's what I found: \u2022 Q: What about visa requirements?\nA: After admission, you'll apply for F-1 (USA) or equivalent student visa. \u2022 You'll need: admission letter, I-20 form, financial proof, passport, and visa interview appointment. \u2022 Q: What documents do I need?\nA: Typical requirements: Official transcripts, GRE scores, 3 recommendation letters, Statement of Purpose, Resume/CV, and English proficiency test (TOEFL/IELTS) if applicable. \u2022 Q: Can I work while studying?\nA: On F-1 visa in USA, you can work on-campus up to 20 hours/week during semesters. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1769319803.0379622,
+      "metadata": {
+        "sources": [
+          {
+            "id": "faq_8",
+            "source": "FAQ: Visa",
+            "excerpt": "Q: What about visa requirements?\nA: After admission, you'll apply for F-1 (USA) or equivalent student visa. You'll need: admission letter, I-20 form, financial proof, passport, and visa interview appo...",
+            "score": 0.638,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "faq_5",
+            "source": "FAQ: Documents",
+            "excerpt": "Q: What documents do I need?\nA: Typical requirements: Official transcripts, GRE scores, 3 recommendation letters, Statement of Purpose, Resume/CV, and English proficiency test (TOEFL/IELTS) if applica...",
+            "score": 0.478,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "faq_13",
+            "source": "FAQ: Work",
+            "excerpt": "Q: Can I work while studying?\nA: On F-1 visa in USA, you can work on-campus up to 20 hours/week during semesters. After first year, you may qualify for CPT (internships) and later OPT (post-graduation...",
+            "score": 0.408,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "faq_7",
+            "source": "FAQ: Funding",
+            "excerpt": "Q: Can I get a scholarship?\nA: Many universities offer merit-based assistantships, fellowships, and scholarships. International students can get tuition waivers plus stipends through TA/RA positions. ...",
+            "score": 0.325,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "faq_4",
+            "source": "FAQ: Strategy",
+            "excerpt": "Q: How many universities should I apply to?\nA: We recommend applying to 6-10 universities with a mix of reach, target, and safety schools. This balances your chances while managing application costs a...",
+            "score": 0.249,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "what are the admission requirements for ETH Zurich university?",
+      "timestamp": 1769319890.8992178,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about EPFL, KTH Royal Institute of Technology, ETH Zurich: \u2022 University: ETH Zurich. \u2022 Program: Master of Science in Computer Science. \u2022 University: KTH Royal Institute of Technology. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Science in Informatics, Master of Science in Computer Science. These programs are available in: Switzerland, Sweden, Germany. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1769319890.9094539,
+      "metadata": {
+        "sources": [
+          {
+            "id": "prog_007",
+            "source": "Program: ETH Zurich - Master of Science in Computer Science",
+            "excerpt": "University: ETH Zurich. Program: Master of Science in Computer Science. Country: Switzerland. Description: ETH Zurich provides world-class CS education with focus on algorithms, systems, and AI. Low t...",
+            "score": 0.622,
+            "url": "https://inf.ethz.ch",
+            "program_id": "prog_007",
+            "university": "ETH Zurich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_030",
+            "source": "Program: KTH Royal Institute of Technology - Master of Science in Computer Science",
+            "excerpt": "University: KTH Royal Institute of Technology. Program: Master of Science in Computer Science. Country: Sweden. Description: KTH provides innovative CS program in Stockholm with no tuition for EU stud...",
+            "score": 0.46,
+            "url": "https://www.kth.se/en/studies/master/computer-science",
+            "program_id": "prog_030",
+            "university": "KTH Royal Institute of Technology",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_020",
+            "source": "Program: EPFL - Master of Science in Computer Science",
+            "excerpt": "University: EPFL. Program: Master of Science in Computer Science. Country: Switzerland. Description: EPFL provides cutting-edge research environment with low tuition. English-taught with international...",
+            "score": 0.442,
+            "url": "https://ic.epfl.ch",
+            "program_id": "prog_020",
+            "university": "EPFL",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_008",
+            "source": "Program: Technical University of Munich - Master of Science in Informatics",
+            "excerpt": "University: Technical University of Munich. Program: Master of Science in Informatics. Country: Germany. Description: TUM offers comprehensive CS program with specializations in software engineering a...",
+            "score": 0.428,
+            "url": "https://www.in.tum.de",
+            "program_id": "prog_008",
+            "university": "Technical University of Munich",
+            "source_type": "program"
+          },
+          {
+            "id": "faq_5",
+            "source": "FAQ: Documents",
+            "excerpt": "Q: What documents do I need?\nA: Typical requirements: Official transcripts, GRE scores, 3 recommendation letters, Statement of Purpose, Resume/CV, and English proficiency test (TOEFL/IELTS) if applica...",
+            "score": 0.427,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "what is the visa approval rate in USA for an Indian student",
+      "timestamp": 1769320215.863558,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about New York University, American University, University of Washington: \u2022 Q: What about visa requirements?\nA: After admission, you'll apply for F-1 (USA) or equivalent student visa. \u2022 You'll need: admission letter, I-20 form, financial proof, passport, and visa interview appointment. \u2022 Q: Can I work while studying?\nA: On F-1 visa in USA, you can work on-campus up to 20 hours/week during semesters. \u2022 After first year, you may qualify for CPT (internships) and later OPT (post-graduation work). \nRelevant programs include: Master of Science in Computer Science, Master of Science in Computer Science & Engineering. These programs are available in: USA. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1769320215.8724866,
+      "metadata": {
+        "sources": [
+          {
+            "id": "faq_8",
+            "source": "FAQ: Visa",
+            "excerpt": "Q: What about visa requirements?\nA: After admission, you'll apply for F-1 (USA) or equivalent student visa. You'll need: admission letter, I-20 form, financial proof, passport, and visa interview appo...",
+            "score": 0.435,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "faq_13",
+            "source": "FAQ: Work",
+            "excerpt": "Q: Can I work while studying?\nA: On F-1 visa in USA, you can work on-campus up to 20 hours/week during semesters. After first year, you may qualify for CPT (internships) and later OPT (post-graduation...",
+            "score": 0.391,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "prog_023",
+            "source": "Program: New York University - Master of Science in Computer Science",
+            "excerpt": "University: New York University. Program: Master of Science in Computer Science. Country: USA. Description: NYU CS offers global perspective with campuses in NYC, Abu Dhabi, and Shanghai. Strong in AI...",
+            "score": 0.383,
+            "url": "https://cs.nyu.edu",
+            "program_id": "prog_023",
+            "university": "New York University",
+            "source_type": "program"
+          },
+          {
+            "id": "stats_american_university",
+            "source": "Admissions Data: American University",
+            "excerpt": "Admission Statistics for American University:. Average accepted GPA: 3.63. Average GRE Verbal: 158. Average GRE Quant: 156. Average Total GRE: 313. Average GRE Analytical: 4.3. Based on 158 admission ...",
+            "score": 0.375,
+            "url": "",
+            "program_id": "",
+            "university": "American University",
+            "source_type": "statistics"
+          },
+          {
+            "id": "prog_017",
+            "source": "Program: University of Washington - Master of Science in Computer Science & Engineering",
+            "excerpt": "University: University of Washington. Program: Master of Science in Computer Science & Engineering. Country: USA. Description: UW CSE offers excellent research opportunities in Seattle's thriving tech...",
+            "score": 0.361,
+            "url": "https://www.cs.washington.edu",
+            "program_id": "prog_017",
+            "university": "University of Washington",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1769319595.7959163,
+  "last_activity": 1769320215.8724947,
+  "metadata": {}
+}

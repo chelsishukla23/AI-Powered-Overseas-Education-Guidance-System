@@ -1,0 +1,42 @@
+{
+  "session_id": "ec8d3fbd-8ccb-458f-925f-a337d4ba4db1",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "What are the top universities for Computer Science?",
+      "timestamp": 1770442797.5041096,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "I apologize, but I don't have enough information to answer your question. Please try rephrasing or ask about specific universities, programs, or application requirements.",
+      "timestamp": 1770442797.5068793,
+      "metadata": {
+        "sources": [],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "What documents do I need for applications?",
+      "timestamp": 1770442802.0214267,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "I apologize, but I don't have enough information to answer your question. Please try rephrasing or ask about specific universities, programs, or application requirements.",
+      "timestamp": 1770442802.0274987,
+      "metadata": {
+        "sources": [],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1770442795.875111,
+  "last_activity": 1770442802.027503,
+  "metadata": {}
+}

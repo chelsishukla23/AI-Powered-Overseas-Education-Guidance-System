@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Recommendation System</title>
+    
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/css/bootstrap.min.css" integrity="sha384-PsH8R72JQ3SOdhVi3uxftmaW6Vc51MKb0q5P2rRUpPvrszuE4W1povHYgTpBfshb" crossorigin="anonymous">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="http://getbootstrap.com/examples/jumbotron-narrow/jumbotron-narrow.css" rel="stylesheet">
+    <style>
+      body {
+	      padding-top: 40px;
+	      padding-bottom: 40px;
+	      background-image: url("../images/University.gif");
+	      background-repeat: repeat-y;
+	      background-position: center;
+      }
+      
+      .service-card {
+        background: white;
+        border-radius: 15px;
+        padding: 30px;
+        margin: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+        text-align: center;
+        cursor: pointer;
+      }
+      
+      .service-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      }
+      
+      .service-icon {
+        font-size: 64px;
+        margin-bottom: 20px;
+      }
+      
+      .service-card.undergraduate .service-icon {
+        color: #28a745;
+      }
+      
+      .service-card.graduate .service-icon {
+        color: #007bff;
+      }
+      
+      .service-card.admission .service-icon {
+        color: #6f42c1;
+      }
+      
+      .service-title {
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+      
+      .service-description {
+        color: #6c757d;
+        font-size: 14px;
+      }
+    </style>
+</head>
+  <body>
+
+    <div class="container">
+      <nav class="navbar navbar-expand-md navbar-dark bg-dark" style="border-radius: 10px; margin-bottom: 20px;">
+          <h3 class="navbar-brand"><i class="fas fa-graduation-cap"></i> University Recommendation System</h3>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExample05" aria-controls="navbarsExample05" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarsExample05">
+              <ul class="navbar-nav mr-auto">
+                <li class="nav-item active">
+                  <a class="nav-link" href="/"><i class="fas fa-home"></i> Home<span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="/undergraduate"><i class="fas fa-university"></i> Undergraduate</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="/graduate"><i class="fas fa-user-graduate"></i> Graduate</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="/admission"><i class="fas fa-file-alt"></i> Admission Analysis</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="/chatbot"><i class="fas fa-comments"></i> Chatbot</a>
+                </li>
+              </ul>
+          </div>
+      </nav>
+  </div>
+
+  <div class="container">
+    <div class="jumbotron" style="background: white; border-radius: 15px;">
+        <h2 class="text-center mb-4">Welcome to University Recommendation System</h2>
+        <p class="text-center text-muted mb-5">Choose a service to get started</p>
+        
+        <div class="row">
+          <div class="col-md-4">
+            <a href="/undergraduate" style="text-decoration: none; color: inherit;">
+              <div class="service-card undergraduate">
+                <div class="service-icon">
+                  <i class="fas fa-university"></i>
+                </div>
+                <div class="service-title">Undergraduate</div>
+                <div class="service-description">
+                  Find the best undergraduate programs based on your profile
+                </div>
+              </div>
+            </a>
+          </div>
+          
+          <div class="col-md-4">
+            <a href="/graduate" style="text-decoration: none; color: inherit;">
+              <div class="service-card graduate">
+                <div class="service-icon">
+                  <i class="fas fa-user-graduate"></i>
+                </div>
+                <div class="service-title">Graduate</div>
+                <div class="service-description">
+                  Discover graduate programs matching your GRE scores and GPA
+                </div>
+              </div>
+            </a>
+          </div>
+          
+          <div class="col-md-4">
+            <a href="/admission" style="text-decoration: none; color: inherit;">
+              <div class="service-card admission">
+                <div class="service-icon">
+                  <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="service-title">Admission Analysis</div>
+                <div class="service-description">
+                  AI-powered analysis of your SOP and Resume with sentiment scoring
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <!--<p>
+          <form action="/hello">
+            GRE Verbal Score:<br>
+           <input type="text" name="greV">
+           <br>
+           GRE Quantitative Score:<br>
+           <input type="text" name="greQ">
+           <br>
+           GRE Writing Score:<br>
+           <input type="text" name="greA">
+           <br>
+           <br>
+           <input type="text" name="cgpa">
+           <br><br>
+           <input type="submit" value="Submit">
+         </form> 
+        </p>-->
+    </div>
+
+    <footer class="footer">
+    </footer>
+  </div>
+  </body>
+</html>

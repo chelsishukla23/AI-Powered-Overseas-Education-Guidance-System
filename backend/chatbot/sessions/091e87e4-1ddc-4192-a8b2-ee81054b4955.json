@@ -1,0 +1,77 @@
+{
+  "session_id": "091e87e4-1ddc-4192-a8b2-ee81054b4955",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "What GRE score do I need?",
+      "timestamp": 1770549753.2224631,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about American University, University Of California, San Diego (UCSD), University Of California, San Diego: \u2022 Q: What is a good GRE score?\nA: For competitive programs, aim for 320+ (Verbal + Quantitative combined). \u2022 Top tier universities often see average scores of 325+. \u2022 Admission Statistics for American University:. \u2022 Average accepted GPA: 3. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1770549753.2241654,
+      "metadata": {
+        "sources": [
+          {
+            "id": "faq_2",
+            "source": "FAQ: Test Scores",
+            "excerpt": "Q: What is a good GRE score?\nA: For competitive programs, aim for 320+ (Verbal + Quantitative combined). Top tier universities often see average scores of 325+. The Analytical Writing score should be ...",
+            "score": 0.705,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "stats_american_university",
+            "source": "Admissions Data: American University",
+            "excerpt": "Admission Statistics for American University:. Average accepted GPA: 3.63. Average GRE Verbal: 158. Average GRE Quant: 156. Average Total GRE: 313. Average GRE Analytical: 4.3. Based on 158 admission ...",
+            "score": 0.563,
+            "url": "",
+            "program_id": "",
+            "university": "American University",
+            "source_type": "statistics"
+          },
+          {
+            "id": "faq_5",
+            "source": "FAQ: Documents",
+            "excerpt": "Q: What documents do I need?\nA: Typical requirements: Official transcripts, GRE scores, 3 recommendation letters, Statement of Purpose, Resume/CV, and English proficiency test (TOEFL/IELTS) if applica...",
+            "score": 0.557,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "stats_university_of_california,_san_diego",
+            "source": "Admissions Data: University Of California, San Diego",
+            "excerpt": "Admission Statistics for University Of California, San Diego:. Average accepted GPA: 3.80. Average GRE Verbal: 160. Average GRE Quant: 165. Average Total GRE: 325. Average GRE Analytical: 4.1. Based o...",
+            "score": 0.54,
+            "url": "",
+            "program_id": "",
+            "university": "University Of California, San Diego",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_university_of_california,_san_diego_(ucsd)",
+            "source": "Admissions Data: University Of California, San Diego (UCSD)",
+            "excerpt": "Admission Statistics for University Of California, San Diego (UCSD):. Average accepted GPA: 3.69. Average GRE Verbal: 148. Average GRE Quant: 163. Average Total GRE: 312. Average GRE Analytical: 4.6. ...",
+            "score": 0.535,
+            "url": "",
+            "program_id": "",
+            "university": "University Of California, San Diego (UCSD)",
+            "source_type": "statistics"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1770549723.873063,
+  "last_activity": 1770549753.2241683,
+  "metadata": {}
+}

@@ -1,0 +1,160 @@
+{
+  "session_id": "995e9f00-4799-4ca0-91a2-d0c6673b2b11",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "What are the top universities for Computer Science?",
+      "timestamp": 1767603705.5634367,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about University of Toronto, Stanford University, Technical University of Munich: \u2022 University: ETH Zurich. \u2022 Program: Master of Science in Computer Science. \u2022 University: Carnegie Mellon University. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Science in Informatics, Master of Science in Computer Science. These programs are available in: Switzerland, Germany, USA. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1767603705.5646794,
+      "metadata": {
+        "sources": [
+          {
+            "id": "prog_007",
+            "source": "Program: ETH Zurich - Master of Science in Computer Science",
+            "excerpt": "University: ETH Zurich. Program: Master of Science in Computer Science. Country: Switzerland. Description: ETH Zurich provides world-class CS education with focus on algorithms, systems, and AI. Low t...",
+            "score": 0.611,
+            "url": "https://inf.ethz.ch",
+            "program_id": "prog_007",
+            "university": "ETH Zurich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_003",
+            "source": "Program: Carnegie Mellon University - Master of Science in Computer Science",
+            "excerpt": "University: Carnegie Mellon University. Program: Master of Science in Computer Science. Country: USA. Description: CMU offers specialized tracks in ML, robotics, and software engineering. Known for ri...",
+            "score": 0.608,
+            "url": "https://www.cs.cmu.edu",
+            "program_id": "prog_003",
+            "university": "Carnegie Mellon University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_008",
+            "source": "Program: Technical University of Munich - Master of Science in Informatics",
+            "excerpt": "University: Technical University of Munich. Program: Master of Science in Informatics. Country: Germany. Description: TUM offers comprehensive CS program with specializations in software engineering a...",
+            "score": 0.601,
+            "url": "https://www.in.tum.de",
+            "program_id": "prog_008",
+            "university": "Technical University of Munich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_002",
+            "source": "Program: Stanford University - Master of Science in Computer Science",
+            "excerpt": "University: Stanford University. Program: Master of Science in Computer Science. Country: USA. Description: Stanford CS provides comprehensive training in software systems, AI, and HCI. Located in Sil...",
+            "score": 0.597,
+            "url": "https://cs.stanford.edu",
+            "program_id": "prog_002",
+            "university": "Stanford University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_005",
+            "source": "Program: University of Toronto - Master of Science in Computer Science",
+            "excerpt": "University: University of Toronto. Program: Master of Science in Computer Science. Country: Canada. Description: U of T offers research-oriented CS program with strengths in AI, ML, and computer graph...",
+            "score": 0.583,
+            "url": "https://web.cs.toronto.edu",
+            "program_id": "prog_005",
+            "university": "University of Toronto",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "Tell me about scholarships for international students",
+      "timestamp": 1767603718.1861784,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about EPFL, Tsinghua University, University of Washington: \u2022 Q: Can I get a scholarship?\nA: Many universities offer merit-based assistantships, fellowships, and scholarships. \u2022 International students can get tuition waivers plus stipends through TA/RA positions. \u2022 Program: Master of Science in Computer Science. \u2022 Q: What about visa requirements?\nA: After admission, you'll apply for F-1 (USA) or equivalent student visa. \nRelevant programs include: Master of Science in Computer Science & Engineering, Master of Science in Computer Science, Master of Engineering in Computer Science. These programs are available in: Switzerland, China, USA. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1767603718.187279,
+      "metadata": {
+        "sources": [
+          {
+            "id": "faq_7",
+            "source": "FAQ: Funding",
+            "excerpt": "Q: Can I get a scholarship?\nA: Many universities offer merit-based assistantships, fellowships, and scholarships. International students can get tuition waivers plus stipends through TA/RA positions. ...",
+            "score": 0.709,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "prog_020",
+            "source": "Program: EPFL - Master of Science in Computer Science",
+            "excerpt": "University: EPFL. Program: Master of Science in Computer Science. Country: Switzerland. Description: EPFL provides cutting-edge research environment with low tuition. English-taught with international...",
+            "score": 0.446,
+            "url": "https://ic.epfl.ch",
+            "program_id": "prog_020",
+            "university": "EPFL",
+            "source_type": "program"
+          },
+          {
+            "id": "faq_8",
+            "source": "FAQ: Visa",
+            "excerpt": "Q: What about visa requirements?\nA: After admission, you'll apply for F-1 (USA) or equivalent student visa. You'll need: admission letter, I-20 form, financial proof, passport, and visa interview appo...",
+            "score": 0.435,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "prog_026",
+            "source": "Program: Tsinghua University - Master of Engineering in Computer Science",
+            "excerpt": "University: Tsinghua University. Program: Master of Engineering in Computer Science. Country: China. Description: Tsinghua provides top-tier CS education in China with growing international programs. ...",
+            "score": 0.387,
+            "url": "https://www.cs.tsinghua.edu.cn",
+            "program_id": "prog_026",
+            "university": "Tsinghua University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_017",
+            "source": "Program: University of Washington - Master of Science in Computer Science & Engineering",
+            "excerpt": "University: University of Washington. Program: Master of Science in Computer Science & Engineering. Country: USA. Description: UW CSE offers excellent research opportunities in Seattle's thriving tech...",
+            "score": 0.366,
+            "url": "https://www.cs.washington.edu",
+            "program_id": "prog_017",
+            "university": "University of Washington",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "hi what is your name",
+      "timestamp": 1767603728.024015,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "I apologize, but I don't have enough information to answer your question. Please try rephrasing or ask about specific universities, programs, or application requirements.",
+      "timestamp": 1767603728.0262382,
+      "metadata": {
+        "sources": [],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1767603691.7657368,
+  "last_activity": 1767603728.0262394,
+  "metadata": {}
+}

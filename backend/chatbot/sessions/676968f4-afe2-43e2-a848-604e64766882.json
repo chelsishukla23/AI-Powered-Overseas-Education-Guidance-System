@@ -1,0 +1,144 @@
+{
+  "session_id": "676968f4-afe2-43e2-a848-604e64766882",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "I have a GRE score of 308 and GPA of 3.4 out of 4 so can you give me sentiment analysis of will I get admission in MIT or Stanford University",
+      "timestamp": 1765177335.449437,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about University Of Michigan, Ann Arbor, Princeton University, Stanford University: \u2022 Admission Statistics for Stanford University:. \u2022 Average accepted GPA: 3. \u2022 Admission Statistics for Princeton University:. \u2022 Average accepted GPA: 3. \nRelevant programs include: Master of Science in Computer Science. These programs are available in: USA. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1765177335.4503458,
+      "metadata": {
+        "sources": [
+          {
+            "id": "stats_stanford_university",
+            "source": "Admissions Data: Stanford University",
+            "excerpt": "Admission Statistics for Stanford University:. Average accepted GPA: 3.84. Average GRE Verbal: 156. Average GRE Quant: 166. Average Total GRE: 322. Average GRE Analytical: 4.4. Based on 702 admission ...",
+            "score": 0.549,
+            "url": "",
+            "program_id": "",
+            "university": "Stanford University",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_princeton_university",
+            "source": "Admissions Data: Princeton University",
+            "excerpt": "Admission Statistics for Princeton University:. Average accepted GPA: 3.84. Average GRE Verbal: 158. Average GRE Quant: 166. Average Total GRE: 324. Average GRE Analytical: 4.6. Based on 329 admission...",
+            "score": 0.503,
+            "url": "",
+            "program_id": "",
+            "university": "Princeton University",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_university_of_michigan,_ann_arbor",
+            "source": "Admissions Data: University Of Michigan, Ann Arbor",
+            "excerpt": "Admission Statistics for University Of Michigan, Ann Arbor:. Average accepted GPA: 3.76. Average GRE Verbal: 156. Average GRE Quant: 164. Average Total GRE: 320. Average GRE Analytical: 4.2. Based on ...",
+            "score": 0.494,
+            "url": "",
+            "program_id": "",
+            "university": "University Of Michigan, Ann Arbor",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_uc_berkeley",
+            "source": "Admissions Data: UC Berkeley",
+            "excerpt": "Admission Statistics for UC Berkeley:. Average accepted GPA: 3.83. Average GRE Verbal: 162. Average GRE Quant: 165. Average Total GRE: 327. Average GRE Analytical: 4.5. Based on 529 admission records....",
+            "score": 0.493,
+            "url": "",
+            "program_id": "",
+            "university": "UC Berkeley",
+            "source_type": "statistics"
+          },
+          {
+            "id": "prog_001",
+            "source": "Program: Massachusetts Institute of Technology - Master of Science in Computer Science",
+            "excerpt": "University: Massachusetts Institute of Technology. Program: Master of Science in Computer Science. Country: USA. Description: MIT's CS program offers cutting-edge research in AI, systems, and theory. ...",
+            "score": 0.479,
+            "url": "https://www.eecs.mit.edu",
+            "program_id": "prog_001",
+            "university": "Massachusetts Institute of Technology",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "I have a GRE score of 308 and GPA of 2.8 out of 4 so can you give me sentiment analysis of will I get admission in MIT or Stanford University",
+      "timestamp": 1765177351.9787056,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about University Of Michigan, Ann Arbor, Princeton University, Stanford University: \u2022 Admission Statistics for Stanford University:. \u2022 Average accepted GPA: 3. \u2022 Admission Statistics for Princeton University:. \u2022 Average accepted GPA: 3. \nRelevant programs include: Master of Science in Computer Science. These programs are available in: USA. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1765177351.9799628,
+      "metadata": {
+        "sources": [
+          {
+            "id": "stats_stanford_university",
+            "source": "Admissions Data: Stanford University",
+            "excerpt": "Admission Statistics for Stanford University:. Average accepted GPA: 3.84. Average GRE Verbal: 156. Average GRE Quant: 166. Average Total GRE: 322. Average GRE Analytical: 4.4. Based on 702 admission ...",
+            "score": 0.55,
+            "url": "",
+            "program_id": "",
+            "university": "Stanford University",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_princeton_university",
+            "source": "Admissions Data: Princeton University",
+            "excerpt": "Admission Statistics for Princeton University:. Average accepted GPA: 3.84. Average GRE Verbal: 158. Average GRE Quant: 166. Average Total GRE: 324. Average GRE Analytical: 4.6. Based on 329 admission...",
+            "score": 0.505,
+            "url": "",
+            "program_id": "",
+            "university": "Princeton University",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_university_of_michigan,_ann_arbor",
+            "source": "Admissions Data: University Of Michigan, Ann Arbor",
+            "excerpt": "Admission Statistics for University Of Michigan, Ann Arbor:. Average accepted GPA: 3.76. Average GRE Verbal: 156. Average GRE Quant: 164. Average Total GRE: 320. Average GRE Analytical: 4.2. Based on ...",
+            "score": 0.497,
+            "url": "",
+            "program_id": "",
+            "university": "University Of Michigan, Ann Arbor",
+            "source_type": "statistics"
+          },
+          {
+            "id": "stats_uc_berkeley",
+            "source": "Admissions Data: UC Berkeley",
+            "excerpt": "Admission Statistics for UC Berkeley:. Average accepted GPA: 3.83. Average GRE Verbal: 162. Average GRE Quant: 165. Average Total GRE: 327. Average GRE Analytical: 4.5. Based on 529 admission records....",
+            "score": 0.493,
+            "url": "",
+            "program_id": "",
+            "university": "UC Berkeley",
+            "source_type": "statistics"
+          },
+          {
+            "id": "prog_001",
+            "source": "Program: Massachusetts Institute of Technology - Master of Science in Computer Science",
+            "excerpt": "University: Massachusetts Institute of Technology. Program: Master of Science in Computer Science. Country: USA. Description: MIT's CS program offers cutting-edge research in AI, systems, and theory. ...",
+            "score": 0.481,
+            "url": "https://www.eecs.mit.edu",
+            "program_id": "prog_001",
+            "university": "Massachusetts Institute of Technology",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1765177331.647171,
+  "last_activity": 1765177351.979964,
+  "metadata": {}
+}

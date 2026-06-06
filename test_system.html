@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Test Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .test-section h3 {
+            margin-top: 0;
+        }
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+        .result {
+            margin-top: 10px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 3px;
+            white-space: pre-wrap;
+        }
+        .success { color: green; font-weight: bold; }
+        .error { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>🔍 University Recommendation System - Test Page</h1>
+    
+    <div class="test-section">
+        <h3>1. Test FastAPI Server (Port 8000)</h3>
+        <button onclick="testFastAPI()">Test FastAPI Health</button>
+        <div id="fastapi-result" class="result"></div>
+    </div>
+
+    <div class="test-section">
+        <h3>2. Test Chat Session Creation</h3>
+        <button onclick="testChatStart()">Test Chat Start</button>
+        <div id="chat-start-result" class="result"></div>
+    </div>
+
+    <div class="test-section">
+        <h3>3. Test Chat Message</h3>
+        <button onclick="testChatMessage()">Send Test Message</button>
+        <div id="chat-message-result" class="result"></div>
+    </div>
+
+    <div class="test-section">
+        <h3>4. Test Flask Server (Port 5000)</h3>
+        <button onclick="testFlaskGraduate()">Test Graduate Predictions</button>
+        <button onclick="testFlaskUndergrad()">Test Undergrad Predictions</button>
+        <div id="flask-result" class="result"></div>
+    </div>
+
+    <div class="test-section">
+        <h3>5. Quick Links</h3>
+        <button onclick="window.open('http://localhost:8000/chatbot', '_blank')">Open Chatbot</button>
+        <button onclick="window.open('http://localhost:8000/undergraduate', '_blank')">Open Undergraduate</button>
+        <button onclick="window.open('http://localhost:8000/graduate', '_blank')">Open Graduate</button>
+        <button onclick="window.open('http://localhost:8000/docs', '_blank')">Open API Docs</button>
+    </div>
+
+    <script>
+        let testSessionId = null;
+
+        async function testFastAPI() {
+            const resultDiv = document.getElementById('fastapi-result');
+            resultDiv.innerHTML = 'Testing...';
+            
+            try {
+                const response = await fetch('http://localhost:8000/health');
+                const data = await response.json();
+                resultDiv.innerHTML = `<span class="success">✅ SUCCESS</span>\n${JSON.stringify(data, null, 2)}`;
+            } catch (error) {
+                resultDiv.innerHTML = `<span class="error">❌ ERROR</span>\n${error.message}`;
+            }
+        }
+
+        async function testChatStart() {
+            const resultDiv = document.getElementById('chat-start-result');
+            resultDiv.innerHTML = 'Testing...';
+            
+            try {
+                const response = await fetch('http://localhost:8000/chat/start', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({})
+                });
+                const data = await response.json();
+                testSessionId = data.session_id;
+                resultDiv.innerHTML = `<span class="success">✅ SUCCESS</span>\nSession ID: ${testSessionId}\n${JSON.stringify(data, null, 2)}`;
+            } catch (error) {
+                resultDiv.innerHTML = `<span class="error">❌ ERROR</span>\n${error.message}`;
+            }
+        }
+
+        async function testChatMessage() {
+            const resultDiv = document.getElementById('chat-message-result');
+            
+            if (!testSessionId) {
+                resultDiv.innerHTML = '<span class="error">⚠️ Please test Chat Start first to get a session ID</span>';
+                return;
+            }
+            
+            resultDiv.innerHTML = 'Sending message...';
+            
+            try {
+                const response = await fetch('http://localhost:8000/chat/message', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        session_id: testSessionId,
+                        message: 'What are the top universities for Computer Science?'
+                    })
+                });
+                const data = await response.json();
+                resultDiv.innerHTML = `<span class="success">✅ SUCCESS</span>\n${JSON.stringify(data, null, 2)}`;
+            } catch (error) {
+                resultDiv.innerHTML = `<span class="error">❌ ERROR</span>\n${error.message}`;
+            }
+        }
+
+        async function testFlaskGraduate() {
+            const resultDiv = document.getElementById('flask-result');
+            resultDiv.innerHTML = 'Testing Graduate Predictions...';
+            
+            try {
+                const url = 'http://localhost:5000/graduatealgo?greV=160&greQ=165&greA=4.5&cgpa=3.8';
+                const response = await fetch(url);
+                const html = await response.text();
+                
+                if (html.includes('Could not load') || html.includes('Error')) {
+                    resultDiv.innerHTML = `<span class="error">❌ ERROR</span>\nFlask server returned error. Check if data files are loaded correctly.`;
+                } else if (html.includes('Graduate Program Recommendations')) {
+                    resultDiv.innerHTML = `<span class="success">✅ SUCCESS</span>\nGraduate predictions working! (Received ${html.length} bytes of HTML)`;
+                } else {
+                    resultDiv.innerHTML = `<span class="error">⚠️ UNEXPECTED</span>\nReceived response but format unexpected.`;
+                }
+            } catch (error) {
+                resultDiv.innerHTML = `<span class="error">❌ ERROR</span>\n${error.message}\n\nMake sure Flask server is running on port 5000`;
+            }
+        }
+
+        async function testFlaskUndergrad() {
+            const resultDiv = document.getElementById('flask-result');
+            resultDiv.innerHTML = 'Testing Undergraduate Predictions...';
+            
+            try {
+                const url = 'http://localhost:5000/undergraduatealgo?sat=1400&tution=50000';
+                const response = await fetch(url);
+                const html = await response.text();
+                
+                if (html.includes('Could not load') || html.includes('Error')) {
+                    resultDiv.innerHTML = `<span class="error">❌ ERROR</span>\nFlask server returned error. Check if data files are loaded correctly.`;
+                } else if (html.includes('Undergraduate University Recommendations')) {
+                    resultDiv.innerHTML = `<span class="success">✅ SUCCESS</span>\nUndergraduate predictions working! (Received ${html.length} bytes of HTML)`;
+                } else {
+                    resultDiv.innerHTML = `<span class="error">⚠️ UNEXPECTED</span>\nReceived response but format unexpected.`;
+                }
+            } catch (error) {
+                resultDiv.innerHTML = `<span class="error">❌ ERROR</span>\n${error.message}\n\nMake sure Flask server is running on port 5000`;
+            }
+        }
+    </script>
+</body>
+</html>

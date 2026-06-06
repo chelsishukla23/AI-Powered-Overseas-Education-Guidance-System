@@ -1,0 +1,211 @@
+{
+  "session_id": "79ef24eb-b72e-4001-a0c7-164f369646da",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "What are the top universities for Computer Science?",
+      "timestamp": 1770877934.8124783,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about ETH Zurich, Technical University of Munich, Stanford University: \u2022 University: ETH Zurich. \u2022 Program: Master of Science in Computer Science. \u2022 University: Carnegie Mellon University. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Science in Computer Science, Master of Science in Informatics. These programs are available in: Canada, USA, Switzerland. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1770877934.8163598,
+      "metadata": {
+        "sources": [
+          {
+            "id": "prog_007",
+            "source": "Program: ETH Zurich - Master of Science in Computer Science",
+            "excerpt": "University: ETH Zurich. Program: Master of Science in Computer Science. Country: Switzerland. Description: ETH Zurich provides world-class CS education with focus on algorithms, systems, and AI. Low t...",
+            "score": 0.611,
+            "url": "https://inf.ethz.ch",
+            "program_id": "prog_007",
+            "university": "ETH Zurich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_003",
+            "source": "Program: Carnegie Mellon University - Master of Science in Computer Science",
+            "excerpt": "University: Carnegie Mellon University. Program: Master of Science in Computer Science. Country: USA. Description: CMU offers specialized tracks in ML, robotics, and software engineering. Known for ri...",
+            "score": 0.608,
+            "url": "https://www.cs.cmu.edu",
+            "program_id": "prog_003",
+            "university": "Carnegie Mellon University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_008",
+            "source": "Program: Technical University of Munich - Master of Science in Informatics",
+            "excerpt": "University: Technical University of Munich. Program: Master of Science in Informatics. Country: Germany. Description: TUM offers comprehensive CS program with specializations in software engineering a...",
+            "score": 0.601,
+            "url": "https://www.in.tum.de",
+            "program_id": "prog_008",
+            "university": "Technical University of Munich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_002",
+            "source": "Program: Stanford University - Master of Science in Computer Science",
+            "excerpt": "University: Stanford University. Program: Master of Science in Computer Science. Country: USA. Description: Stanford CS provides comprehensive training in software systems, AI, and HCI. Located in Sil...",
+            "score": 0.597,
+            "url": "https://cs.stanford.edu",
+            "program_id": "prog_002",
+            "university": "Stanford University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_005",
+            "source": "Program: University of Toronto - Master of Science in Computer Science",
+            "excerpt": "University: University of Toronto. Program: Master of Science in Computer Science. Country: Canada. Description: U of T offers research-oriented CS program with strengths in AI, ML, and computer graph...",
+            "score": 0.583,
+            "url": "https://web.cs.toronto.edu",
+            "program_id": "prog_005",
+            "university": "University of Toronto",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "What are the admission requirements for ETH Zurich?",
+      "timestamp": 1770881311.4854712,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about ETH Zurich, EPFL, University Of Pennsylvania (UPenn): \u2022 University: ETH Zurich. \u2022 Program: Master of Science in Computer Science. \u2022 Q: What documents do I need?\nA: Typical requirements: Official transcripts, GRE scores, 3 recommendation letters, Statement of Purpose, Resume/CV, and English proficiency test (TOEFL/IELTS) if applicable. \u2022 University: KTH Royal Institute of Technology. \nRelevant programs include: Master of Science in Computer Science. These programs are available in: Sweden, Switzerland. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1770881311.489297,
+      "metadata": {
+        "sources": [
+          {
+            "id": "prog_007",
+            "source": "Program: ETH Zurich - Master of Science in Computer Science",
+            "excerpt": "University: ETH Zurich. Program: Master of Science in Computer Science. Country: Switzerland. Description: ETH Zurich provides world-class CS education with focus on algorithms, systems, and AI. Low t...",
+            "score": 0.577,
+            "url": "https://inf.ethz.ch",
+            "program_id": "prog_007",
+            "university": "ETH Zurich",
+            "source_type": "program"
+          },
+          {
+            "id": "faq_5",
+            "source": "FAQ: Documents",
+            "excerpt": "Q: What documents do I need?\nA: Typical requirements: Official transcripts, GRE scores, 3 recommendation letters, Statement of Purpose, Resume/CV, and English proficiency test (TOEFL/IELTS) if applica...",
+            "score": 0.442,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "prog_030",
+            "source": "Program: KTH Royal Institute of Technology - Master of Science in Computer Science",
+            "excerpt": "University: KTH Royal Institute of Technology. Program: Master of Science in Computer Science. Country: Sweden. Description: KTH provides innovative CS program in Stockholm with no tuition for EU stud...",
+            "score": 0.41,
+            "url": "https://www.kth.se/en/studies/master/computer-science",
+            "program_id": "prog_030",
+            "university": "KTH Royal Institute of Technology",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_020",
+            "source": "Program: EPFL - Master of Science in Computer Science",
+            "excerpt": "University: EPFL. Program: Master of Science in Computer Science. Country: Switzerland. Description: EPFL provides cutting-edge research environment with low tuition. English-taught with international...",
+            "score": 0.398,
+            "url": "https://ic.epfl.ch",
+            "program_id": "prog_020",
+            "university": "EPFL",
+            "source_type": "program"
+          },
+          {
+            "id": "stats_university_of_pennsylvania_(upenn)",
+            "source": "Admissions Data: University Of Pennsylvania (UPenn)",
+            "excerpt": "Admission Statistics for University Of Pennsylvania (UPenn):. Average accepted GPA: 3.82. Average GRE Verbal: 153. Average GRE Quant: 163. Average Total GRE: 316. Average GRE Analytical: 4.3. Based on...",
+            "score": 0.386,
+            "url": "",
+            "program_id": "",
+            "university": "University Of Pennsylvania (UPenn)",
+            "source_type": "statistics"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "What scholarships are available in Sweden?",
+      "timestamp": 1770882598.8859828,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about ETH Zurich, EPFL, McGill University: \u2022 Q: Can I get a scholarship?\nA: Many universities offer merit-based assistantships, fellowships, and scholarships. \u2022 International students can get tuition waivers plus stipends through TA/RA positions. \u2022 University: KTH Royal Institute of Technology. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Science in Computer Science. These programs are available in: Canada, Sweden, Switzerland. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1770882598.891089,
+      "metadata": {
+        "sources": [
+          {
+            "id": "faq_7",
+            "source": "FAQ: Funding",
+            "excerpt": "Q: Can I get a scholarship?\nA: Many universities offer merit-based assistantships, fellowships, and scholarships. International students can get tuition waivers plus stipends through TA/RA positions. ...",
+            "score": 0.529,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "prog_030",
+            "source": "Program: KTH Royal Institute of Technology - Master of Science in Computer Science",
+            "excerpt": "University: KTH Royal Institute of Technology. Program: Master of Science in Computer Science. Country: Sweden. Description: KTH provides innovative CS program in Stockholm with no tuition for EU stud...",
+            "score": 0.496,
+            "url": "https://www.kth.se/en/studies/master/computer-science",
+            "program_id": "prog_030",
+            "university": "KTH Royal Institute of Technology",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_024",
+            "source": "Program: McGill University - Master of Science in Computer Science",
+            "excerpt": "University: McGill University. Program: Master of Science in Computer Science. Country: Canada. Description: McGill CS provides research-focused program in Montreal's bilingual city. Affordable tuitio...",
+            "score": 0.407,
+            "url": "https://www.cs.mcgill.ca",
+            "program_id": "prog_024",
+            "university": "McGill University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_020",
+            "source": "Program: EPFL - Master of Science in Computer Science",
+            "excerpt": "University: EPFL. Program: Master of Science in Computer Science. Country: Switzerland. Description: EPFL provides cutting-edge research environment with low tuition. English-taught with international...",
+            "score": 0.401,
+            "url": "https://ic.epfl.ch",
+            "program_id": "prog_020",
+            "university": "EPFL",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_007",
+            "source": "Program: ETH Zurich - Master of Science in Computer Science",
+            "excerpt": "University: ETH Zurich. Program: Master of Science in Computer Science. Country: Switzerland. Description: ETH Zurich provides world-class CS education with focus on algorithms, systems, and AI. Low t...",
+            "score": 0.387,
+            "url": "https://inf.ethz.ch",
+            "program_id": "prog_007",
+            "university": "ETH Zurich",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1770877928.2661946,
+  "last_activity": 1770882598.891092,
+  "metadata": {}
+}

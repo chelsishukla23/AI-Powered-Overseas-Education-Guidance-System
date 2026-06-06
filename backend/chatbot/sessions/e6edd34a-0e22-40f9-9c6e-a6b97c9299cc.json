@@ -1,0 +1,77 @@
+{
+  "session_id": "e6edd34a-0e22-40f9-9c6e-a6b97c9299cc",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "What universities are good for computer science?",
+      "timestamp": 1770818974.8000786,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about Stanford University, ETH Zurich, Carnegie Mellon University: \u2022 University: Carnegie Mellon University. \u2022 Program: Master of Science in Computer Science. \u2022 University: Stanford University. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Science in Computer Science. These programs are available in: USA, Switzerland, Canada. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1770818974.801902,
+      "metadata": {
+        "sources": [
+          {
+            "id": "prog_003",
+            "source": "Program: Carnegie Mellon University - Master of Science in Computer Science",
+            "excerpt": "University: Carnegie Mellon University. Program: Master of Science in Computer Science. Country: USA. Description: CMU offers specialized tracks in ML, robotics, and software engineering. Known for ri...",
+            "score": 0.606,
+            "url": "https://www.cs.cmu.edu",
+            "program_id": "prog_003",
+            "university": "Carnegie Mellon University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_002",
+            "source": "Program: Stanford University - Master of Science in Computer Science",
+            "excerpt": "University: Stanford University. Program: Master of Science in Computer Science. Country: USA. Description: Stanford CS provides comprehensive training in software systems, AI, and HCI. Located in Sil...",
+            "score": 0.604,
+            "url": "https://cs.stanford.edu",
+            "program_id": "prog_002",
+            "university": "Stanford University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_007",
+            "source": "Program: ETH Zurich - Master of Science in Computer Science",
+            "excerpt": "University: ETH Zurich. Program: Master of Science in Computer Science. Country: Switzerland. Description: ETH Zurich provides world-class CS education with focus on algorithms, systems, and AI. Low t...",
+            "score": 0.602,
+            "url": "https://inf.ethz.ch",
+            "program_id": "prog_007",
+            "university": "ETH Zurich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_005",
+            "source": "Program: University of Toronto - Master of Science in Computer Science",
+            "excerpt": "University: University of Toronto. Program: Master of Science in Computer Science. Country: Canada. Description: U of T offers research-oriented CS program with strengths in AI, ML, and computer graph...",
+            "score": 0.593,
+            "url": "https://web.cs.toronto.edu",
+            "program_id": "prog_005",
+            "university": "University of Toronto",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_006",
+            "source": "Program: University of British Columbia - Master of Science in Computer Science",
+            "excerpt": "University: University of British Columbia. Program: Master of Science in Computer Science. Country: Canada. Description: UBC CS program focuses on theoretical and applied computing with strong resear...",
+            "score": 0.59,
+            "url": "https://www.cs.ubc.ca",
+            "program_id": "prog_006",
+            "university": "University of British Columbia",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1770818972.4483752,
+  "last_activity": 1770818974.8019044,
+  "metadata": {}
+}

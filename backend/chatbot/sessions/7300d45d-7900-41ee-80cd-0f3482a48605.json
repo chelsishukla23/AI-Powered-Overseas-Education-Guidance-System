@@ -1,0 +1,211 @@
+{
+  "session_id": "7300d45d-7900-41ee-80cd-0f3482a48605",
+  "user_id": null,
+  "user_profile": {},
+  "messages": [
+    {
+      "role": "user",
+      "content": "What are the top universities for Computer Science?",
+      "timestamp": 1769682323.6174185,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about Technical University of Munich, University of Toronto, Carnegie Mellon University: \u2022 University: ETH Zurich. \u2022 Program: Master of Science in Computer Science. \u2022 University: Carnegie Mellon University. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Science in Computer Science, Master of Science in Informatics. These programs are available in: Canada, Switzerland, USA. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1769682323.6190445,
+      "metadata": {
+        "sources": [
+          {
+            "id": "prog_007",
+            "source": "Program: ETH Zurich - Master of Science in Computer Science",
+            "excerpt": "University: ETH Zurich. Program: Master of Science in Computer Science. Country: Switzerland. Description: ETH Zurich provides world-class CS education with focus on algorithms, systems, and AI. Low t...",
+            "score": 0.611,
+            "url": "https://inf.ethz.ch",
+            "program_id": "prog_007",
+            "university": "ETH Zurich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_003",
+            "source": "Program: Carnegie Mellon University - Master of Science in Computer Science",
+            "excerpt": "University: Carnegie Mellon University. Program: Master of Science in Computer Science. Country: USA. Description: CMU offers specialized tracks in ML, robotics, and software engineering. Known for ri...",
+            "score": 0.608,
+            "url": "https://www.cs.cmu.edu",
+            "program_id": "prog_003",
+            "university": "Carnegie Mellon University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_008",
+            "source": "Program: Technical University of Munich - Master of Science in Informatics",
+            "excerpt": "University: Technical University of Munich. Program: Master of Science in Informatics. Country: Germany. Description: TUM offers comprehensive CS program with specializations in software engineering a...",
+            "score": 0.601,
+            "url": "https://www.in.tum.de",
+            "program_id": "prog_008",
+            "university": "Technical University of Munich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_002",
+            "source": "Program: Stanford University - Master of Science in Computer Science",
+            "excerpt": "University: Stanford University. Program: Master of Science in Computer Science. Country: USA. Description: Stanford CS provides comprehensive training in software systems, AI, and HCI. Located in Sil...",
+            "score": 0.597,
+            "url": "https://cs.stanford.edu",
+            "program_id": "prog_002",
+            "university": "Stanford University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_005",
+            "source": "Program: University of Toronto - Master of Science in Computer Science",
+            "excerpt": "University: University of Toronto. Program: Master of Science in Computer Science. Country: Canada. Description: U of T offers research-oriented CS program with strengths in AI, ML, and computer graph...",
+            "score": 0.583,
+            "url": "https://web.cs.toronto.edu",
+            "program_id": "prog_005",
+            "university": "University of Toronto",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "Tell me more about Master of Science in Computer Science",
+      "timestamp": 1769682334.3517995,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about University of Toronto, Technical University of Munich, Nanyang Technological University: \u2022 University: Technical University of Munich. \u2022 Program: Master of Science in Informatics. \u2022 University: Nanyang Technological University. \u2022 Program: Master of Science in Computer Science. \nRelevant programs include: Master of Science in Computer Science, Master of Philosophy in Advanced Computer Science, Master of Science in Informatics. These programs are available in: Germany, Canada, UK. \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1769682334.3534884,
+      "metadata": {
+        "sources": [
+          {
+            "id": "prog_008",
+            "source": "Program: Technical University of Munich - Master of Science in Informatics",
+            "excerpt": "University: Technical University of Munich. Program: Master of Science in Informatics. Country: Germany. Description: TUM offers comprehensive CS program with specializations in software engineering a...",
+            "score": 0.515,
+            "url": "https://www.in.tum.de",
+            "program_id": "prog_008",
+            "university": "Technical University of Munich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_012",
+            "source": "Program: Nanyang Technological University - Master of Science in Computer Science",
+            "excerpt": "University: Nanyang Technological University. Program: Master of Science in Computer Science. Country: Singapore. Description: NTU CS program focuses on software systems, AI, and cybersecurity. Modern...",
+            "score": 0.491,
+            "url": "https://www.ntu.edu.sg/scse",
+            "program_id": "prog_012",
+            "university": "Nanyang Technological University",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_007",
+            "source": "Program: ETH Zurich - Master of Science in Computer Science",
+            "excerpt": "University: ETH Zurich. Program: Master of Science in Computer Science. Country: Switzerland. Description: ETH Zurich provides world-class CS education with focus on algorithms, systems, and AI. Low t...",
+            "score": 0.489,
+            "url": "https://inf.ethz.ch",
+            "program_id": "prog_007",
+            "university": "ETH Zurich",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_005",
+            "source": "Program: University of Toronto - Master of Science in Computer Science",
+            "excerpt": "University: University of Toronto. Program: Master of Science in Computer Science. Country: Canada. Description: U of T offers research-oriented CS program with strengths in AI, ML, and computer graph...",
+            "score": 0.485,
+            "url": "https://web.cs.toronto.edu",
+            "program_id": "prog_005",
+            "university": "University of Toronto",
+            "source_type": "program"
+          },
+          {
+            "id": "prog_009",
+            "source": "Program: University of Cambridge - Master of Philosophy in Advanced Computer Science",
+            "excerpt": "University: University of Cambridge. Program: Master of Philosophy in Advanced Computer Science. Country: UK. Description: Cambridge MPhil provides research-intensive training in CS with emphasis on d...",
+            "score": 0.476,
+            "url": "https://www.cl.cam.ac.uk",
+            "program_id": "prog_009",
+            "university": "University of Cambridge",
+            "source_type": "program"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    },
+    {
+      "role": "user",
+      "content": "what are the visa requirements for USA",
+      "timestamp": 1769682358.1497436,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the available data, here's what I found about American University: \u2022 Q: What about visa requirements?\nA: After admission, you'll apply for F-1 (USA) or equivalent student visa. \u2022 You'll need: admission letter, I-20 form, financial proof, passport, and visa interview appointment. \u2022 Q: Can I work while studying?\nA: On F-1 visa in USA, you can work on-campus up to 20 hours/week during semesters. \u2022 After first year, you may qualify for CPT (internships) and later OPT (post-graduation work). \n[Retrieved from 5 sources in the knowledge base] \n\u26a0\ufe0f Note: This is a fallback response (OpenAI API unavailable). Please verify information from official university sources.",
+      "timestamp": 1769682358.1517744,
+      "metadata": {
+        "sources": [
+          {
+            "id": "faq_8",
+            "source": "FAQ: Visa",
+            "excerpt": "Q: What about visa requirements?\nA: After admission, you'll apply for F-1 (USA) or equivalent student visa. You'll need: admission letter, I-20 form, financial proof, passport, and visa interview appo...",
+            "score": 0.608,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "faq_13",
+            "source": "FAQ: Work",
+            "excerpt": "Q: Can I work while studying?\nA: On F-1 visa in USA, you can work on-campus up to 20 hours/week during semesters. After first year, you may qualify for CPT (internships) and later OPT (post-graduation...",
+            "score": 0.428,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "faq_5",
+            "source": "FAQ: Documents",
+            "excerpt": "Q: What documents do I need?\nA: Typical requirements: Official transcripts, GRE scores, 3 recommendation letters, Statement of Purpose, Resume/CV, and English proficiency test (TOEFL/IELTS) if applica...",
+            "score": 0.398,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          },
+          {
+            "id": "stats_american_university",
+            "source": "Admissions Data: American University",
+            "excerpt": "Admission Statistics for American University:. Average accepted GPA: 3.63. Average GRE Verbal: 158. Average GRE Quant: 156. Average Total GRE: 313. Average GRE Analytical: 4.3. Based on 158 admission ...",
+            "score": 0.305,
+            "url": "",
+            "program_id": "",
+            "university": "American University",
+            "source_type": "statistics"
+          },
+          {
+            "id": "faq_7",
+            "source": "FAQ: Funding",
+            "excerpt": "Q: Can I get a scholarship?\nA: Many universities offer merit-based assistantships, fellowships, and scholarships. International students can get tuition waivers plus stipends through TA/RA positions. ...",
+            "score": 0.303,
+            "url": "",
+            "program_id": "",
+            "university": "",
+            "source_type": "faq"
+          }
+        ],
+        "confidence": "Medium",
+        "used_fallback": true
+      }
+    }
+  ],
+  "created_at": 1769682319.681483,
+  "last_activity": 1769682358.1517758,
+  "metadata": {}
+}

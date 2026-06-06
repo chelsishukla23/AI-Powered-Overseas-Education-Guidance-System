@@ -1,0 +1,11 @@
+{
+  "sop_text": "Throughout my undergraduate studies in Computer Science at MIT, I have developed a deep passion for artificial intelligence and machine learning. I am determined to pursue a PhD to advance the field of natural language processing and contribute to cutting-edge research. My goal is to become a leading researcher in AI ethics, developing transparent and accountable machine learning systems. I am confident that my strong academic background, research experience, and dedication make me an excellent candidate for your program. I have consistently demonstrated excellence in my coursework and published papers in top-tier conferences.",
+  "resume_text": "EDUCATION\nMassachusetts Institute of Technology, Cambridge, MA\nBachelor of Science in Computer Science, GPA: 3.9/4.0\nRelevant Coursework: Machine Learning, Deep Learning, Natural Language Processing, AI Ethics\n\nRESEARCH EXPERIENCE\nResearch Assistant | MIT CSAIL | 2022-2023\n• Led team of 4 researchers developing novel transformer architectures for NLP\n• Achieved 95% accuracy improvement over baseline models\n• Published 2 papers in top-tier conferences (AAAI, NeurIPS)\n• Managed research grant of $50,000\n\nMachine Learning Engineer Intern | Google Brain | Summer 2022\n• Developed production ML pipeline serving 10M+ users\n• Reduced inference latency by 45% through optimization\n• Saved $200K annually in infrastructure costs\n\nTECHNICAL SKILLS\nLanguages: Python, C++, Java, JavaScript\nFrameworks: PyTorch, TensorFlow, scikit-learn, Hugging Face\nTools: Git, Docker, AWS, Kubernetes\n\nPUBLICATIONS\n• 'Interpretable Attention Mechanisms' - NeurIPS 2023\n• 'Ethical AI Systems' - AAAI 2023",
+  "gpa": 3.9,
+  "gpa_scale": 4.0,
+  "gre_verbal": 168,
+  "gre_quant": 170,
+  "toefl": 115,
+  "target_countries": ["USA", "UK", "Canada"],
+  "program_type": "PhD"
+}
